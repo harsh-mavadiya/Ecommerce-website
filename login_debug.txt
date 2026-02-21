@@ -1,0 +1,108 @@
+2026-02-15 08:43:16 - Login attempt for: admin@shopsphere.com
+Login Failed: Invalid Password for admin@shopsphere.com
+2026-02-15 08:44:58 - Login attempt for: admin@shopsphere.com
+Login Failed: Invalid Password for admin@shopsphere.com
+2026-02-15 11:12:35 - Login attempt for: admin@shopsphere.com
+Login Failed: Invalid Password for admin@shopsphere.com
+2026-02-15 11:12:56 - Login attempt for: admin@shopsphere.com
+Login Failed: Invalid Password for admin@shopsphere.com
+2026-02-15 11:16:15 - Login attempt for: admin@shopsphere.com
+Login Failed: Invalid Password for admin@shopsphere.com
+2026-02-15 11:16:55 - Login attempt for: john@example.com
+Login Failed: Invalid Password for john@example.com
+2026-02-15 11:19:56 - Login attempt for: john@example.com
+Login Failed: Invalid Password for john@example.com
+2026-02-15 11:23:07 - Login attempt for: admin@shopsphere.com
+Login Failed: Invalid Password for admin@shopsphere.com
+2026-02-15 11:23:36 - Login attempt for: admin@shopsphere.com
+Login Success for admin@shopsphere.com (Role: admin)
+2026-02-15 11:37:12 - Login attempt for: admin@shopsphere.com
+Login Success for admin@shopsphere.com (Role: admin)
+2026-02-15 11:57:05 - Login attempt for: admin@shopsphere.com
+Login Success for admin@shopsphere.com (Role: admin)
+2026-02-15 12:09:37 - Login attempt for: admin@shopsphere.com
+Login Success for admin@shopsphere.com (Role: admin)
+2026-02-15 12:33:26 - Login attempt for: admin@shopsphere.com
+Login Success for admin@shopsphere.com (Role: admin)
+2026-02-15 13:00:14 - Login attempt for: john@example.com
+Login Failed: Invalid Password for john@example.com
+2026-02-15 13:02:42 - Login attempt for: john@example.com
+Login Failed: Invalid Password for john@example.com
+2026-02-15 13:03:33 - Login attempt for: john@example.com
+Login Failed: Invalid Password for john@example.com
+2026-02-15 13:06:08 - Login attempt for: john@example.com
+Login Failed: Invalid Password for john@example.com
+2026-02-15 13:06:40 - Login attempt for: admin@shopsphere.com
+Login Success for admin@shopsphere.com (Role: admin)
+2026-02-15 13:07:20 - Login attempt for: john@example.com
+Login Failed: Invalid Password for john@example.com
+2026-02-15 13:10:46 - Login attempt for: test@shopsphere.com
+Login Failed: Invalid Password for test@shopsphere.com
+2026-02-15 13:11:09 - Login attempt for: test@shopsphere.com
+Login Failed: Invalid Password for test@shopsphere.com
+2026-02-15 13:11:38 - Login attempt for: test@shopsphere.com
+Login Failed: Invalid Password for test@shopsphere.com
+2026-02-15 13:12:40 - Login attempt for: test@shopsphere.com
+Login Failed: Invalid Password for test@shopsphere.com
+2026-02-15 13:18:18 - Login attempt for: test@shopsphere.com
+Login Success for test@shopsphere.com (Role: customer)
+2026-02-15 13:19:46 - Login attempt for: test@shopsphere.com
+Login Success for test@shopsphere.com (Role: customer)
+2026-02-15 13:20:22 - Login attempt for: admin@shopsphere.com
+Login Success for admin@shopsphere.com (Role: admin)
+2026-02-15 13:21:27 - Login attempt for: john@example.com
+Login Failed: Invalid Password for john@example.com
+2026-02-15 13:22:56 - Login attempt for: harshmavadiya1298@gmail.com
+Login Success for harshmavadiya1298@gmail.com (Role: customer)
+2026-02-16 05:25:33 - Login attempt for: test@shopsphere.com
+Login Success for test@shopsphere.com (Role: customer)
+2026-02-16 18:55:21 - Login attempt for: test@shopsphere.com
+Login Success for test@shopsphere.com (Role: customer)
+2026-02-17 16:09:05 - Login attempt for: test@shopsphere.com
+Login Success for test@shopsphere.com (Role: customer)
+2026-02-17 16:53:51 - Login attempt for: admin@shopsphere.com
+Login Success for admin@shopsphere.com (Role: admin)
+2026-02-17 16:56:49 - Login attempt for: test@shopsphere.com
+2026-02-17 16:57:02 - Login attempt for: admin@shopsphere.com
+2026-02-18 05:16:06 - Login attempt for: test@shopsphere.com
+2026-02-18 16:30:15 - Login attempt for: john@example.com
+2026-02-18 16:32:34 - Login attempt for: john@example.com
+2026-02-18 16:34:16 - Login attempt for: john@example.com
+2026-02-18 16:34:41 - Login attempt for: admin@shopsphere.com
+2026-02-18 16:34:57 - Login attempt for: john@example.com
+2026-02-18 16:45:31 - Login attempt for: test@shopsphere.com
+2026-02-18 16:45:55 - Login attempt for: john@example.com
+2026-02-19 05:22:57 - Login attempt for: admin@shopsphere.com
+2026-02-19 05:50:26 - Login attempt for: admin@shopsphere.com
+2026-02-19 15:49:47 - Login attempt for: admin@shopsphere.com
+2026-02-19 15:50:01 - Login attempt for: john@example.com
+2026-02-20 04:52:15 - Login attempt for: john@example.com
+2026-02-20 04:52:25 - Login attempt for: admin@shopsphere.com
+2026-02-20 05:25:15 - Login attempt for: admin@shopsphere.com
+2026-02-20 05:27:17 - Login attempt for: admin@shopsphere.com
+2026-02-20 05:29:27 - Login attempt for: john@example.com
+2026-02-20 05:33:51 - Login attempt for: admin@shopsphere.com
+2026-02-20 05:34:33 - Login attempt for: admin@shopsphere.com
+2026-02-20 05:39:42 - Login attempt for: john@example.com
+2026-02-20 15:48:40 - Login attempt for: admin@shopsphere.com
+2026-02-20 15:49:07 - Login attempt for: john@example.com
+2026-02-20 16:15:42 - Login attempt for: rajmavadiya@gmail.com
+Login Failed: Email not found - rajmavadiya@gmail.com
+2026-02-20 16:16:12 - Login attempt for: admin@shopsphere.com
+2026-02-20 16:23:17 - Login attempt for: rajmavadiya@gmail.com
+2026-02-20 16:24:24 - Login attempt for: rajmavadiya@gmail.com
+Login Failed: Invalid Password for rajmavadiya@gmail.com
+2026-02-20 16:24:44 - Login attempt for: rajmavadiya@gmail.com
+Login Failed: Invalid Password for rajmavadiya@gmail.com
+2026-02-20 16:25:25 - Login attempt for: rajmavadiya@gmail.com
+Login Failed: Invalid Password for rajmavadiya@gmail.com
+2026-02-20 16:25:36 - Login attempt for: admin@shopsphere.com
+2026-02-20 16:43:36 - Login attempt for: test@shopsphere.com
+2026-02-20 17:02:54 - Login attempt for: admin@shopsphere.com
+2026-02-20 17:03:08 - Login attempt for: admin@shopsphere.com
+2026-02-20 17:11:13 - Login attempt for: test@shopsphere.com
+2026-02-21 11:07:05 - Login attempt for: admin@shopsphere.com
+2026-02-21 11:07:28 - Login attempt for: test@shopsphere.com
+2026-02-21 12:06:44 - Login attempt for: test@example.com
+2026-02-21 14:12:07 - Login attempt for: admin@shopsphere.com
+2026-02-21 14:12:33 - Login attempt for: john@example.com

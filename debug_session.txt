@@ -1,0 +1,5081 @@
+2026-02-15 11:24:09 - Index Session: Array
+(
+    [user_id] => 1
+    [username] => admin
+    [user_role] => admin
+)
+
+2026-02-15 11:24:21 - Index Session: Array
+(
+    [user_id] => 1
+    [username] => admin
+    [user_role] => admin
+)
+
+2026-02-15 11:32:09 - Index Session: Array
+(
+    [user_id] => 1
+    [username] => admin
+    [user_role] => admin
+)
+
+2026-02-15 11:32:11 - Index Session: Array
+(
+    [user_id] => 1
+    [username] => admin
+    [user_role] => admin
+)
+
+2026-02-15 11:32:35 - Index Session: Array
+(
+    [user_id] => 1
+    [username] => admin
+    [user_role] => admin
+)
+
+2026-02-15 11:33:28 - Index Session: Array
+(
+    [user_id] => 1
+    [username] => admin
+    [user_role] => admin
+)
+
+2026-02-15 11:33:40 - Index Session: Array
+(
+    [user_id] => 1
+    [username] => admin
+    [user_role] => admin
+)
+
+2026-02-15 11:33:42 - Index Session: Array
+(
+    [user_id] => 1
+    [username] => admin
+    [user_role] => admin
+)
+
+2026-02-15 11:33:56 - Index Session: Array
+(
+)
+
+2026-02-15 11:56:48 - Index Session: Array
+(
+)
+
+2026-02-15 12:07:18 - Index Session: Array
+(
+)
+
+2026-02-15 12:13:32 - Index Session: Array
+(
+    [user_id] => 1
+    [username] => admin
+    [user_role] => admin
+    [success] => Welcome back, Administrator!
+)
+
+2026-02-15 12:32:42 - Index Session: Array
+(
+    [user_id] => 1
+    [username] => admin
+    [user_role] => admin
+    [success] => Welcome back, Administrator!
+)
+
+2026-02-15 12:32:45 - Index Session: Array
+(
+    [user_id] => 1
+    [username] => admin
+    [user_role] => admin
+    [success] => Welcome back, Administrator!
+)
+
+2026-02-15 12:33:00 - Index Session: Array
+(
+)
+
+2026-02-15 12:33:05 - Index Session: Array
+(
+)
+
+2026-02-15 12:40:08 - Index Session: Array
+(
+    [user_id] => 1
+    [username] => admin
+    [user_role] => admin
+)
+
+2026-02-15 12:40:10 - Index Session: Array
+(
+    [user_id] => 1
+    [username] => admin
+    [user_role] => admin
+)
+
+2026-02-15 12:40:15 - Index Session: Array
+(
+    [user_id] => 1
+    [username] => admin
+    [user_role] => admin
+)
+
+2026-02-15 12:59:17 - Index Session: Array
+(
+)
+
+2026-02-15 12:59:22 - Index Session: Array
+(
+)
+
+2026-02-15 13:06:46 - Index Session: Array
+(
+)
+
+2026-02-15 13:06:48 - Index Session: Array
+(
+)
+
+2026-02-15 13:18:19 - Index Session: Array
+(
+    [user_id] => 15
+    [username] => testuser
+    [user_role] => customer
+    [success] => Welcome back, Test User!
+)
+
+2026-02-15 13:18:22 - Index Session: Array
+(
+    [user_id] => 15
+    [username] => testuser
+    [user_role] => customer
+    [success] => Welcome back, Test User!
+)
+
+2026-02-15 13:18:24 - Index Session: Array
+(
+    [user_id] => 15
+    [username] => testuser
+    [user_role] => customer
+    [success] => Welcome back, Test User!
+)
+
+2026-02-15 13:19:08 - Index Session: Array
+(
+)
+
+2026-02-15 13:19:22 - Index Session: Array
+(
+)
+
+2026-02-15 13:19:24 - Index Session: Array
+(
+)
+
+2026-02-15 13:19:46 - Index Session: Array
+(
+    [user_id] => 15
+    [username] => testuser
+    [user_role] => customer
+    [success] => Welcome back, Test User!
+)
+
+2026-02-15 13:20:13 - Index Session: Array
+(
+)
+
+2026-02-15 13:20:52 - Index Session: Array
+(
+    [user_id] => 1
+    [username] => admin
+    [user_role] => admin
+    [success] => Welcome back, Administrator!
+)
+
+2026-02-15 13:20:56 - Index Session: Array
+(
+    [user_id] => 1
+    [username] => admin
+    [user_role] => admin
+    [success] => Welcome back, Administrator!
+)
+
+2026-02-15 13:20:58 - Index Session: Array
+(
+)
+
+2026-02-15 13:22:56 - Index Session: Array
+(
+    [user_id] => 16
+    [username] => student
+    [user_role] => customer
+    [success] => Welcome back, Mavadiya Harshkumar Sanjaybhai!
+)
+
+2026-02-15 13:23:29 - Index Session: Array
+(
+    [user_id] => 16
+    [username] => student
+    [user_role] => customer
+    [success] => Welcome back, Mavadiya Harshkumar Sanjaybhai!
+)
+
+2026-02-15 13:23:37 - Index Session: Array
+(
+    [user_id] => 16
+    [username] => student
+    [user_role] => customer
+    [success] => Welcome back, Mavadiya Harshkumar Sanjaybhai!
+)
+
+2026-02-15 13:23:40 - Index Session: Array
+(
+    [user_id] => 16
+    [username] => student
+    [user_role] => customer
+    [success] => Welcome back, Mavadiya Harshkumar Sanjaybhai!
+)
+
+2026-02-15 13:30:45 - Index Session: Array
+(
+    [user_id] => 16
+    [username] => student
+    [user_role] => customer
+    [success] => Welcome back, Mavadiya Harshkumar Sanjaybhai!
+)
+
+2026-02-15 13:48:40 - Index Session: Array
+(
+    [user_id] => 16
+    [username] => student
+    [user_role] => customer
+    [success] => Welcome back, Mavadiya Harshkumar Sanjaybhai!
+)
+
+2026-02-15 13:51:31 - Index Session: Array
+(
+    [user_id] => 16
+    [username] => student
+    [user_role] => customer
+    [success] => Welcome back, Mavadiya Harshkumar Sanjaybhai!
+)
+
+2026-02-15 13:56:58 - Index Session: Array
+(
+    [user_id] => 16
+    [username] => student
+    [user_role] => customer
+    [success] => Welcome back, Mavadiya Harshkumar Sanjaybhai!
+)
+
+2026-02-15 13:57:08 - Index Session: Array
+(
+    [user_id] => 16
+    [username] => student
+    [user_role] => customer
+    [success] => Welcome back, Mavadiya Harshkumar Sanjaybhai!
+)
+
+2026-02-15 13:57:54 - Index Session: Array
+(
+    [user_id] => 16
+    [username] => student
+    [user_role] => customer
+    [success] => Welcome back, Mavadiya Harshkumar Sanjaybhai!
+)
+
+2026-02-15 13:59:58 - Index Session: Array
+(
+    [user_id] => 16
+    [username] => student
+    [user_role] => customer
+    [success] => Welcome back, Mavadiya Harshkumar Sanjaybhai!
+)
+
+2026-02-15 14:00:29 - Index Session: Array
+(
+    [user_id] => 16
+    [username] => student
+    [user_role] => customer
+    [success] => Welcome back, Mavadiya Harshkumar Sanjaybhai!
+)
+
+2026-02-15 14:03:20 - Index Session: Array
+(
+    [user_id] => 16
+    [username] => student
+    [user_role] => customer
+    [success] => Welcome back, Mavadiya Harshkumar Sanjaybhai!
+)
+
+2026-02-15 14:03:33 - Index Session: Array
+(
+    [user_id] => 16
+    [username] => student
+    [user_role] => customer
+    [success] => Welcome back, Mavadiya Harshkumar Sanjaybhai!
+)
+
+2026-02-15 14:03:43 - Index Session: Array
+(
+    [user_id] => 16
+    [username] => student
+    [user_role] => customer
+    [success] => Welcome back, Mavadiya Harshkumar Sanjaybhai!
+)
+
+2026-02-15 14:04:24 - Index Session: Array
+(
+    [user_id] => 16
+    [username] => student
+    [user_role] => customer
+    [success] => Welcome back, Mavadiya Harshkumar Sanjaybhai!
+)
+
+2026-02-15 14:04:25 - Index Session: Array
+(
+    [user_id] => 16
+    [username] => student
+    [user_role] => customer
+    [success] => Welcome back, Mavadiya Harshkumar Sanjaybhai!
+)
+
+2026-02-15 14:04:25 - Index Session: Array
+(
+    [user_id] => 16
+    [username] => student
+    [user_role] => customer
+    [success] => Welcome back, Mavadiya Harshkumar Sanjaybhai!
+)
+
+2026-02-15 14:04:26 - Index Session: Array
+(
+    [user_id] => 16
+    [username] => student
+    [user_role] => customer
+    [success] => Welcome back, Mavadiya Harshkumar Sanjaybhai!
+)
+
+2026-02-15 14:04:26 - Index Session: Array
+(
+    [user_id] => 16
+    [username] => student
+    [user_role] => customer
+    [success] => Welcome back, Mavadiya Harshkumar Sanjaybhai!
+)
+
+2026-02-15 14:04:26 - Index Session: Array
+(
+    [user_id] => 16
+    [username] => student
+    [user_role] => customer
+    [success] => Welcome back, Mavadiya Harshkumar Sanjaybhai!
+)
+
+2026-02-15 14:07:58 - Index Session: Array
+(
+    [user_id] => 16
+    [username] => student
+    [user_role] => customer
+    [success] => Welcome back, Mavadiya Harshkumar Sanjaybhai!
+)
+
+2026-02-15 14:08:07 - Index Session: Array
+(
+    [user_id] => 16
+    [username] => student
+    [user_role] => customer
+    [success] => Welcome back, Mavadiya Harshkumar Sanjaybhai!
+)
+
+2026-02-15 14:10:52 - Index Session: Array
+(
+    [user_id] => 16
+    [username] => student
+    [user_role] => customer
+    [success] => Welcome back, Mavadiya Harshkumar Sanjaybhai!
+)
+
+2026-02-15 14:24:42 - Index Session: Array
+(
+    [user_id] => 16
+    [username] => student
+    [user_role] => customer
+    [success] => Welcome back, Mavadiya Harshkumar Sanjaybhai!
+)
+
+2026-02-15 14:27:49 - Index Session: Array
+(
+    [user_id] => 16
+    [username] => student
+    [user_role] => customer
+    [success] => Welcome back, Mavadiya Harshkumar Sanjaybhai!
+)
+
+2026-02-15 14:27:50 - Index Session: Array
+(
+    [user_id] => 16
+    [username] => student
+    [user_role] => customer
+    [success] => Welcome back, Mavadiya Harshkumar Sanjaybhai!
+)
+
+2026-02-15 14:28:25 - Index Session: Array
+(
+    [user_id] => 16
+    [username] => student
+    [user_role] => customer
+    [success] => Welcome back, Mavadiya Harshkumar Sanjaybhai!
+)
+
+2026-02-15 14:30:58 - Index Session: Array
+(
+    [user_id] => 16
+    [username] => student
+    [user_role] => customer
+    [success] => Welcome back, Mavadiya Harshkumar Sanjaybhai!
+)
+
+2026-02-15 14:30:59 - Index Session: Array
+(
+    [user_id] => 16
+    [username] => student
+    [user_role] => customer
+    [success] => Welcome back, Mavadiya Harshkumar Sanjaybhai!
+)
+
+2026-02-15 14:31:01 - Index Session: Array
+(
+    [user_id] => 16
+    [username] => student
+    [user_role] => customer
+    [success] => Welcome back, Mavadiya Harshkumar Sanjaybhai!
+)
+
+2026-02-15 14:31:03 - Index Session: Array
+(
+    [user_id] => 16
+    [username] => student
+    [user_role] => customer
+    [success] => Welcome back, Mavadiya Harshkumar Sanjaybhai!
+)
+
+2026-02-15 14:31:30 - Index Session: Array
+(
+    [user_id] => 16
+    [username] => student
+    [user_role] => customer
+    [success] => Welcome back, Mavadiya Harshkumar Sanjaybhai!
+)
+
+2026-02-15 14:31:35 - Index Session: Array
+(
+    [user_id] => 16
+    [username] => student
+    [user_role] => customer
+    [success] => Welcome back, Mavadiya Harshkumar Sanjaybhai!
+)
+
+2026-02-15 14:31:50 - Index Session: Array
+(
+    [user_id] => 16
+    [username] => student
+    [user_role] => customer
+    [success] => Welcome back, Mavadiya Harshkumar Sanjaybhai!
+)
+
+2026-02-15 14:33:44 - Index Session: Array
+(
+    [user_id] => 16
+    [username] => student
+    [user_role] => customer
+    [success] => Welcome back, Mavadiya Harshkumar Sanjaybhai!
+)
+
+2026-02-15 14:38:53 - Index Session: Array
+(
+    [user_id] => 16
+    [username] => student
+    [user_role] => customer
+    [success] => Welcome back, Mavadiya Harshkumar Sanjaybhai!
+)
+
+2026-02-15 14:40:16 - Index Session: Array
+(
+    [user_id] => 16
+    [username] => student
+    [user_role] => customer
+    [success] => Welcome back, Mavadiya Harshkumar Sanjaybhai!
+)
+
+2026-02-15 14:41:15 - Index Session: Array
+(
+    [user_id] => 16
+    [username] => student
+    [user_role] => customer
+    [success] => Welcome back, Mavadiya Harshkumar Sanjaybhai!
+)
+
+2026-02-15 14:42:17 - Index Session: Array
+(
+    [user_id] => 16
+    [username] => student
+    [user_role] => customer
+    [success] => Welcome back, Mavadiya Harshkumar Sanjaybhai!
+)
+
+2026-02-15 14:42:41 - Index Session: Array
+(
+    [user_id] => 16
+    [username] => student
+    [user_role] => customer
+    [success] => Welcome back, Mavadiya Harshkumar Sanjaybhai!
+)
+
+2026-02-15 14:42:54 - Index Session: Array
+(
+    [user_id] => 16
+    [username] => student
+    [user_role] => customer
+    [success] => Welcome back, Mavadiya Harshkumar Sanjaybhai!
+)
+
+2026-02-15 14:43:03 - Index Session: Array
+(
+    [user_id] => 16
+    [username] => student
+    [user_role] => customer
+    [success] => Welcome back, Mavadiya Harshkumar Sanjaybhai!
+)
+
+2026-02-15 14:43:26 - Index Session: Array
+(
+    [user_id] => 16
+    [username] => student
+    [user_role] => customer
+    [success] => Welcome back, Mavadiya Harshkumar Sanjaybhai!
+)
+
+2026-02-15 14:43:35 - Index Session: Array
+(
+    [user_id] => 16
+    [username] => student
+    [user_role] => customer
+    [success] => Welcome back, Mavadiya Harshkumar Sanjaybhai!
+)
+
+2026-02-15 14:43:54 - Index Session: Array
+(
+    [user_id] => 16
+    [username] => student
+    [user_role] => customer
+    [success] => Welcome back, Mavadiya Harshkumar Sanjaybhai!
+)
+
+2026-02-15 14:44:18 - Index Session: Array
+(
+    [user_id] => 16
+    [username] => student
+    [user_role] => customer
+    [success] => Welcome back, Mavadiya Harshkumar Sanjaybhai!
+)
+
+2026-02-15 15:08:55 - Index Session: Array
+(
+    [user_id] => 16
+    [username] => student
+    [user_role] => customer
+    [success] => Welcome back, Mavadiya Harshkumar Sanjaybhai!
+)
+
+2026-02-15 15:11:48 - Index Session: Array
+(
+    [user_id] => 16
+    [username] => student
+    [user_role] => customer
+    [success] => Welcome back, Mavadiya Harshkumar Sanjaybhai!
+)
+
+2026-02-15 15:11:53 - Index Session: Array
+(
+    [user_id] => 16
+    [username] => student
+    [user_role] => customer
+    [success] => Welcome back, Mavadiya Harshkumar Sanjaybhai!
+)
+
+2026-02-15 15:12:18 - Index Session: Array
+(
+    [user_id] => 16
+    [username] => student
+    [user_role] => customer
+    [success] => Welcome back, Mavadiya Harshkumar Sanjaybhai!
+)
+
+2026-02-15 15:19:07 - Index Session: Array
+(
+    [user_id] => 16
+    [username] => student
+    [user_role] => customer
+    [success] => Welcome back, Mavadiya Harshkumar Sanjaybhai!
+)
+
+2026-02-15 15:25:50 - Index Session: Array
+(
+    [user_id] => 16
+    [username] => student
+    [user_role] => customer
+    [success] => Welcome back, Mavadiya Harshkumar Sanjaybhai!
+)
+
+2026-02-15 15:25:53 - Index Session: Array
+(
+    [user_id] => 16
+    [username] => student
+    [user_role] => customer
+    [success] => Welcome back, Mavadiya Harshkumar Sanjaybhai!
+)
+
+2026-02-15 15:30:43 - Index Session: Array
+(
+    [user_id] => 16
+    [username] => student
+    [user_role] => customer
+    [success] => Welcome back, Mavadiya Harshkumar Sanjaybhai!
+)
+
+2026-02-15 15:30:45 - Index Session: Array
+(
+    [user_id] => 16
+    [username] => student
+    [user_role] => customer
+    [success] => Welcome back, Mavadiya Harshkumar Sanjaybhai!
+)
+
+2026-02-15 15:31:14 - Index Session: Array
+(
+    [user_id] => 16
+    [username] => student
+    [user_role] => customer
+    [success] => Welcome back, Mavadiya Harshkumar Sanjaybhai!
+)
+
+2026-02-15 15:32:06 - Index Session: Array
+(
+    [user_id] => 16
+    [username] => student
+    [user_role] => customer
+    [success] => Welcome back, Mavadiya Harshkumar Sanjaybhai!
+)
+
+2026-02-15 15:32:40 - Index Session: Array
+(
+    [user_id] => 16
+    [username] => student
+    [user_role] => customer
+    [success] => Welcome back, Mavadiya Harshkumar Sanjaybhai!
+)
+
+2026-02-15 15:34:53 - Index Session: Array
+(
+    [user_id] => 16
+    [username] => student
+    [user_role] => customer
+    [success] => Welcome back, Mavadiya Harshkumar Sanjaybhai!
+)
+
+2026-02-15 15:36:44 - Index Session: Array
+(
+    [user_id] => 16
+    [username] => student
+    [user_role] => customer
+    [success] => Welcome back, Mavadiya Harshkumar Sanjaybhai!
+)
+
+2026-02-15 15:37:20 - Index Session: Array
+(
+    [user_id] => 16
+    [username] => student
+    [user_role] => customer
+    [success] => Welcome back, Mavadiya Harshkumar Sanjaybhai!
+)
+
+2026-02-15 15:37:21 - Index Session: Array
+(
+    [user_id] => 16
+    [username] => student
+    [user_role] => customer
+    [success] => Welcome back, Mavadiya Harshkumar Sanjaybhai!
+)
+
+2026-02-15 15:38:36 - Index Session: Array
+(
+    [user_id] => 16
+    [username] => student
+    [user_role] => customer
+    [success] => Welcome back, Mavadiya Harshkumar Sanjaybhai!
+)
+
+2026-02-15 15:39:33 - Index Session: Array
+(
+    [user_id] => 16
+    [username] => student
+    [user_role] => customer
+    [success] => Welcome back, Mavadiya Harshkumar Sanjaybhai!
+)
+
+2026-02-15 15:39:40 - Index Session: Array
+(
+    [user_id] => 16
+    [username] => student
+    [user_role] => customer
+    [success] => Welcome back, Mavadiya Harshkumar Sanjaybhai!
+)
+
+2026-02-15 15:51:09 - Index Session: Array
+(
+    [user_id] => 16
+    [username] => student
+    [user_role] => customer
+    [success] => Welcome back, Mavadiya Harshkumar Sanjaybhai!
+)
+
+2026-02-15 15:57:15 - Index Session: Array
+(
+    [user_id] => 16
+    [username] => student
+    [user_role] => customer
+    [success] => Welcome back, Mavadiya Harshkumar Sanjaybhai!
+)
+
+2026-02-15 15:59:52 - Index Session: Array
+(
+    [user_id] => 16
+    [username] => student
+    [user_role] => customer
+    [success] => Welcome back, Mavadiya Harshkumar Sanjaybhai!
+)
+
+2026-02-15 16:00:08 - Index Session: Array
+(
+    [user_id] => 16
+    [username] => student
+    [user_role] => customer
+    [success] => Welcome back, Mavadiya Harshkumar Sanjaybhai!
+)
+
+2026-02-15 16:02:20 - Index Session: Array
+(
+    [user_id] => 16
+    [username] => student
+    [user_role] => customer
+    [success] => Welcome back, Mavadiya Harshkumar Sanjaybhai!
+)
+
+2026-02-15 16:02:36 - Index Session: Array
+(
+    [user_id] => 16
+    [username] => student
+    [user_role] => customer
+    [success] => Welcome back, Mavadiya Harshkumar Sanjaybhai!
+)
+
+2026-02-15 16:02:38 - Index Session: Array
+(
+    [user_id] => 16
+    [username] => student
+    [user_role] => customer
+    [success] => Welcome back, Mavadiya Harshkumar Sanjaybhai!
+)
+
+2026-02-15 16:02:43 - Index Session: Array
+(
+    [user_id] => 16
+    [username] => student
+    [user_role] => customer
+    [success] => Welcome back, Mavadiya Harshkumar Sanjaybhai!
+)
+
+2026-02-15 16:05:48 - Index Session: Array
+(
+    [user_id] => 16
+    [username] => student
+    [user_role] => customer
+    [success] => Welcome back, Mavadiya Harshkumar Sanjaybhai!
+)
+
+2026-02-15 16:05:55 - Index Session: Array
+(
+    [user_id] => 16
+    [username] => student
+    [user_role] => customer
+    [success] => Welcome back, Mavadiya Harshkumar Sanjaybhai!
+)
+
+2026-02-15 16:06:33 - Index Session: Array
+(
+    [user_id] => 16
+    [username] => student
+    [user_role] => customer
+    [success] => Welcome back, Mavadiya Harshkumar Sanjaybhai!
+)
+
+2026-02-15 16:10:39 - Index Session: Array
+(
+    [user_id] => 16
+    [username] => student
+    [user_role] => customer
+    [success] => Welcome back, Mavadiya Harshkumar Sanjaybhai!
+)
+
+2026-02-15 16:13:39 - Index Session: Array
+(
+    [user_id] => 16
+    [username] => student
+    [user_role] => customer
+    [success] => Welcome back, Mavadiya Harshkumar Sanjaybhai!
+)
+
+2026-02-15 16:14:32 - Index Session: Array
+(
+    [user_id] => 16
+    [username] => student
+    [user_role] => customer
+    [success] => Welcome back, Mavadiya Harshkumar Sanjaybhai!
+)
+
+2026-02-15 16:14:33 - Index Session: Array
+(
+    [user_id] => 16
+    [username] => student
+    [user_role] => customer
+    [success] => Welcome back, Mavadiya Harshkumar Sanjaybhai!
+)
+
+2026-02-15 16:14:33 - Index Session: Array
+(
+    [user_id] => 16
+    [username] => student
+    [user_role] => customer
+    [success] => Welcome back, Mavadiya Harshkumar Sanjaybhai!
+)
+
+2026-02-15 16:14:33 - Index Session: Array
+(
+    [user_id] => 16
+    [username] => student
+    [user_role] => customer
+    [success] => Welcome back, Mavadiya Harshkumar Sanjaybhai!
+)
+
+2026-02-15 16:14:34 - Index Session: Array
+(
+    [user_id] => 16
+    [username] => student
+    [user_role] => customer
+    [success] => Welcome back, Mavadiya Harshkumar Sanjaybhai!
+)
+
+2026-02-16 05:25:24 - Index Session: Array
+(
+)
+
+2026-02-16 05:25:36 - Index Session: Array
+(
+    [user_id] => 15
+    [username] => testuser
+    [user_role] => customer
+    [success] => Welcome back, Test User!
+)
+
+2026-02-16 05:33:50 - Index Session: Array
+(
+    [user_id] => 15
+    [username] => testuser
+    [user_role] => customer
+    [success] => Welcome back, Test User!
+)
+
+2026-02-16 05:34:14 - Index Session: Array
+(
+    [user_id] => 15
+    [username] => testuser
+    [user_role] => customer
+    [success] => Welcome back, Test User!
+)
+
+2026-02-16 05:34:25 - Index Session: Array
+(
+    [user_id] => 15
+    [username] => testuser
+    [user_role] => customer
+    [success] => Welcome back, Test User!
+)
+
+2026-02-16 05:38:28 - Index Session: Array
+(
+    [user_id] => 15
+    [username] => testuser
+    [user_role] => customer
+    [success] => Welcome back, Test User!
+)
+
+2026-02-16 05:38:29 - Index Session: Array
+(
+    [user_id] => 15
+    [username] => testuser
+    [user_role] => customer
+    [success] => Welcome back, Test User!
+)
+
+2026-02-16 05:38:29 - Index Session: Array
+(
+    [user_id] => 15
+    [username] => testuser
+    [user_role] => customer
+    [success] => Welcome back, Test User!
+)
+
+2026-02-16 05:38:29 - Index Session: Array
+(
+    [user_id] => 15
+    [username] => testuser
+    [user_role] => customer
+    [success] => Welcome back, Test User!
+)
+
+2026-02-16 05:38:30 - Index Session: Array
+(
+    [user_id] => 15
+    [username] => testuser
+    [user_role] => customer
+    [success] => Welcome back, Test User!
+)
+
+2026-02-16 05:38:30 - Index Session: Array
+(
+    [user_id] => 15
+    [username] => testuser
+    [user_role] => customer
+    [success] => Welcome back, Test User!
+)
+
+2026-02-16 05:38:30 - Index Session: Array
+(
+    [user_id] => 15
+    [username] => testuser
+    [user_role] => customer
+    [success] => Welcome back, Test User!
+)
+
+2026-02-16 05:38:30 - Index Session: Array
+(
+    [user_id] => 15
+    [username] => testuser
+    [user_role] => customer
+    [success] => Welcome back, Test User!
+)
+
+2026-02-16 05:38:30 - Index Session: Array
+(
+    [user_id] => 15
+    [username] => testuser
+    [user_role] => customer
+    [success] => Welcome back, Test User!
+)
+
+2026-02-16 05:38:31 - Index Session: Array
+(
+    [user_id] => 15
+    [username] => testuser
+    [user_role] => customer
+    [success] => Welcome back, Test User!
+)
+
+2026-02-16 05:38:31 - Index Session: Array
+(
+    [user_id] => 15
+    [username] => testuser
+    [user_role] => customer
+    [success] => Welcome back, Test User!
+)
+
+2026-02-16 05:38:31 - Index Session: Array
+(
+    [user_id] => 15
+    [username] => testuser
+    [user_role] => customer
+    [success] => Welcome back, Test User!
+)
+
+2026-02-16 05:38:31 - Index Session: Array
+(
+    [user_id] => 15
+    [username] => testuser
+    [user_role] => customer
+    [success] => Welcome back, Test User!
+)
+
+2026-02-16 05:38:31 - Index Session: Array
+(
+    [user_id] => 15
+    [username] => testuser
+    [user_role] => customer
+    [success] => Welcome back, Test User!
+)
+
+2026-02-16 05:38:32 - Index Session: Array
+(
+    [user_id] => 15
+    [username] => testuser
+    [user_role] => customer
+    [success] => Welcome back, Test User!
+)
+
+2026-02-16 05:38:32 - Index Session: Array
+(
+    [user_id] => 15
+    [username] => testuser
+    [user_role] => customer
+    [success] => Welcome back, Test User!
+)
+
+2026-02-16 05:38:32 - Index Session: Array
+(
+    [user_id] => 15
+    [username] => testuser
+    [user_role] => customer
+    [success] => Welcome back, Test User!
+)
+
+2026-02-16 05:38:32 - Index Session: Array
+(
+    [user_id] => 15
+    [username] => testuser
+    [user_role] => customer
+    [success] => Welcome back, Test User!
+)
+
+2026-02-16 05:38:32 - Index Session: Array
+(
+    [user_id] => 15
+    [username] => testuser
+    [user_role] => customer
+    [success] => Welcome back, Test User!
+)
+
+2026-02-16 05:40:20 - Index Session: Array
+(
+    [user_id] => 15
+    [username] => testuser
+    [user_role] => customer
+    [success] => Welcome back, Test User!
+)
+
+2026-02-16 05:40:20 - Index Session: Array
+(
+    [user_id] => 15
+    [username] => testuser
+    [user_role] => customer
+    [success] => Welcome back, Test User!
+)
+
+2026-02-16 05:40:21 - Index Session: Array
+(
+    [user_id] => 15
+    [username] => testuser
+    [user_role] => customer
+    [success] => Welcome back, Test User!
+)
+
+2026-02-16 05:40:21 - Index Session: Array
+(
+    [user_id] => 15
+    [username] => testuser
+    [user_role] => customer
+    [success] => Welcome back, Test User!
+)
+
+2026-02-16 05:40:21 - Index Session: Array
+(
+    [user_id] => 15
+    [username] => testuser
+    [user_role] => customer
+    [success] => Welcome back, Test User!
+)
+
+2026-02-16 05:40:21 - Index Session: Array
+(
+    [user_id] => 15
+    [username] => testuser
+    [user_role] => customer
+    [success] => Welcome back, Test User!
+)
+
+2026-02-16 05:40:21 - Index Session: Array
+(
+    [user_id] => 15
+    [username] => testuser
+    [user_role] => customer
+    [success] => Welcome back, Test User!
+)
+
+2026-02-16 05:40:21 - Index Session: Array
+(
+    [user_id] => 15
+    [username] => testuser
+    [user_role] => customer
+    [success] => Welcome back, Test User!
+)
+
+2026-02-16 05:40:22 - Index Session: Array
+(
+    [user_id] => 15
+    [username] => testuser
+    [user_role] => customer
+    [success] => Welcome back, Test User!
+)
+
+2026-02-16 05:40:22 - Index Session: Array
+(
+    [user_id] => 15
+    [username] => testuser
+    [user_role] => customer
+    [success] => Welcome back, Test User!
+)
+
+2026-02-16 05:40:22 - Index Session: Array
+(
+    [user_id] => 15
+    [username] => testuser
+    [user_role] => customer
+    [success] => Welcome back, Test User!
+)
+
+2026-02-16 05:40:22 - Index Session: Array
+(
+    [user_id] => 15
+    [username] => testuser
+    [user_role] => customer
+    [success] => Welcome back, Test User!
+)
+
+2026-02-16 05:40:22 - Index Session: Array
+(
+    [user_id] => 15
+    [username] => testuser
+    [user_role] => customer
+    [success] => Welcome back, Test User!
+)
+
+2026-02-16 05:43:05 - Index Session: Array
+(
+    [user_id] => 15
+    [username] => testuser
+    [user_role] => customer
+    [success] => Welcome back, Test User!
+)
+
+2026-02-16 05:43:06 - Index Session: Array
+(
+    [user_id] => 15
+    [username] => testuser
+    [user_role] => customer
+    [success] => Welcome back, Test User!
+)
+
+2026-02-16 05:43:06 - Index Session: Array
+(
+    [user_id] => 15
+    [username] => testuser
+    [user_role] => customer
+    [success] => Welcome back, Test User!
+)
+
+2026-02-16 05:43:06 - Index Session: Array
+(
+    [user_id] => 15
+    [username] => testuser
+    [user_role] => customer
+    [success] => Welcome back, Test User!
+)
+
+2026-02-16 05:43:07 - Index Session: Array
+(
+    [user_id] => 15
+    [username] => testuser
+    [user_role] => customer
+    [success] => Welcome back, Test User!
+)
+
+2026-02-16 05:43:07 - Index Session: Array
+(
+    [user_id] => 15
+    [username] => testuser
+    [user_role] => customer
+    [success] => Welcome back, Test User!
+)
+
+2026-02-16 05:43:07 - Index Session: Array
+(
+    [user_id] => 15
+    [username] => testuser
+    [user_role] => customer
+    [success] => Welcome back, Test User!
+)
+
+2026-02-16 05:43:07 - Index Session: Array
+(
+    [user_id] => 15
+    [username] => testuser
+    [user_role] => customer
+    [success] => Welcome back, Test User!
+)
+
+2026-02-16 05:43:07 - Index Session: Array
+(
+    [user_id] => 15
+    [username] => testuser
+    [user_role] => customer
+    [success] => Welcome back, Test User!
+)
+
+2026-02-16 05:43:07 - Index Session: Array
+(
+    [user_id] => 15
+    [username] => testuser
+    [user_role] => customer
+    [success] => Welcome back, Test User!
+)
+
+2026-02-16 05:43:08 - Index Session: Array
+(
+    [user_id] => 15
+    [username] => testuser
+    [user_role] => customer
+    [success] => Welcome back, Test User!
+)
+
+2026-02-16 05:43:08 - Index Session: Array
+(
+    [user_id] => 15
+    [username] => testuser
+    [user_role] => customer
+    [success] => Welcome back, Test User!
+)
+
+2026-02-16 05:45:05 - Index Session: Array
+(
+    [user_id] => 15
+    [username] => testuser
+    [user_role] => customer
+    [success] => Welcome back, Test User!
+)
+
+2026-02-16 05:45:07 - Index Session: Array
+(
+    [user_id] => 15
+    [username] => testuser
+    [user_role] => customer
+    [success] => Welcome back, Test User!
+)
+
+2026-02-16 05:45:08 - Index Session: Array
+(
+    [user_id] => 15
+    [username] => testuser
+    [user_role] => customer
+    [success] => Welcome back, Test User!
+)
+
+2026-02-16 05:45:08 - Index Session: Array
+(
+    [user_id] => 15
+    [username] => testuser
+    [user_role] => customer
+    [success] => Welcome back, Test User!
+)
+
+2026-02-16 05:45:08 - Index Session: Array
+(
+    [user_id] => 15
+    [username] => testuser
+    [user_role] => customer
+    [success] => Welcome back, Test User!
+)
+
+2026-02-16 05:45:08 - Index Session: Array
+(
+    [user_id] => 15
+    [username] => testuser
+    [user_role] => customer
+    [success] => Welcome back, Test User!
+)
+
+2026-02-16 05:45:08 - Index Session: Array
+(
+    [user_id] => 15
+    [username] => testuser
+    [user_role] => customer
+    [success] => Welcome back, Test User!
+)
+
+2026-02-16 05:45:09 - Index Session: Array
+(
+    [user_id] => 15
+    [username] => testuser
+    [user_role] => customer
+    [success] => Welcome back, Test User!
+)
+
+2026-02-16 05:45:09 - Index Session: Array
+(
+    [user_id] => 15
+    [username] => testuser
+    [user_role] => customer
+    [success] => Welcome back, Test User!
+)
+
+2026-02-16 05:45:09 - Index Session: Array
+(
+    [user_id] => 15
+    [username] => testuser
+    [user_role] => customer
+    [success] => Welcome back, Test User!
+)
+
+2026-02-16 05:45:09 - Index Session: Array
+(
+    [user_id] => 15
+    [username] => testuser
+    [user_role] => customer
+    [success] => Welcome back, Test User!
+)
+
+2026-02-16 05:45:09 - Index Session: Array
+(
+    [user_id] => 15
+    [username] => testuser
+    [user_role] => customer
+    [success] => Welcome back, Test User!
+)
+
+2026-02-16 05:45:09 - Index Session: Array
+(
+    [user_id] => 15
+    [username] => testuser
+    [user_role] => customer
+    [success] => Welcome back, Test User!
+)
+
+2026-02-16 05:45:10 - Index Session: Array
+(
+    [user_id] => 15
+    [username] => testuser
+    [user_role] => customer
+    [success] => Welcome back, Test User!
+)
+
+2026-02-16 05:45:10 - Index Session: Array
+(
+    [user_id] => 15
+    [username] => testuser
+    [user_role] => customer
+    [success] => Welcome back, Test User!
+)
+
+2026-02-16 05:45:10 - Index Session: Array
+(
+    [user_id] => 15
+    [username] => testuser
+    [user_role] => customer
+    [success] => Welcome back, Test User!
+)
+
+2026-02-16 05:46:22 - Index Session: Array
+(
+    [user_id] => 15
+    [username] => testuser
+    [user_role] => customer
+    [success] => Welcome back, Test User!
+)
+
+2026-02-16 05:49:30 - Index Session: Array
+(
+    [user_id] => 15
+    [username] => testuser
+    [user_role] => customer
+    [success] => Welcome back, Test User!
+)
+
+2026-02-16 05:49:31 - Index Session: Array
+(
+    [user_id] => 15
+    [username] => testuser
+    [user_role] => customer
+    [success] => Welcome back, Test User!
+)
+
+2026-02-16 05:49:31 - Index Session: Array
+(
+    [user_id] => 15
+    [username] => testuser
+    [user_role] => customer
+    [success] => Welcome back, Test User!
+)
+
+2026-02-16 05:49:31 - Index Session: Array
+(
+    [user_id] => 15
+    [username] => testuser
+    [user_role] => customer
+    [success] => Welcome back, Test User!
+)
+
+2026-02-16 05:49:31 - Index Session: Array
+(
+    [user_id] => 15
+    [username] => testuser
+    [user_role] => customer
+    [success] => Welcome back, Test User!
+)
+
+2026-02-16 05:49:32 - Index Session: Array
+(
+    [user_id] => 15
+    [username] => testuser
+    [user_role] => customer
+    [success] => Welcome back, Test User!
+)
+
+2026-02-16 05:49:32 - Index Session: Array
+(
+    [user_id] => 15
+    [username] => testuser
+    [user_role] => customer
+    [success] => Welcome back, Test User!
+)
+
+2026-02-16 05:49:32 - Index Session: Array
+(
+    [user_id] => 15
+    [username] => testuser
+    [user_role] => customer
+    [success] => Welcome back, Test User!
+)
+
+2026-02-16 05:49:32 - Index Session: Array
+(
+    [user_id] => 15
+    [username] => testuser
+    [user_role] => customer
+    [success] => Welcome back, Test User!
+)
+
+2026-02-16 05:49:32 - Index Session: Array
+(
+    [user_id] => 15
+    [username] => testuser
+    [user_role] => customer
+    [success] => Welcome back, Test User!
+)
+
+2026-02-16 05:49:33 - Index Session: Array
+(
+    [user_id] => 15
+    [username] => testuser
+    [user_role] => customer
+    [success] => Welcome back, Test User!
+)
+
+2026-02-16 05:49:33 - Index Session: Array
+(
+    [user_id] => 15
+    [username] => testuser
+    [user_role] => customer
+    [success] => Welcome back, Test User!
+)
+
+2026-02-16 05:49:33 - Index Session: Array
+(
+    [user_id] => 15
+    [username] => testuser
+    [user_role] => customer
+    [success] => Welcome back, Test User!
+)
+
+2026-02-16 05:49:33 - Index Session: Array
+(
+    [user_id] => 15
+    [username] => testuser
+    [user_role] => customer
+    [success] => Welcome back, Test User!
+)
+
+2026-02-16 05:49:33 - Index Session: Array
+(
+    [user_id] => 15
+    [username] => testuser
+    [user_role] => customer
+    [success] => Welcome back, Test User!
+)
+
+2026-02-16 05:49:34 - Index Session: Array
+(
+    [user_id] => 15
+    [username] => testuser
+    [user_role] => customer
+    [success] => Welcome back, Test User!
+)
+
+2026-02-16 05:49:34 - Index Session: Array
+(
+    [user_id] => 15
+    [username] => testuser
+    [user_role] => customer
+    [success] => Welcome back, Test User!
+)
+
+2026-02-16 05:49:34 - Index Session: Array
+(
+    [user_id] => 15
+    [username] => testuser
+    [user_role] => customer
+    [success] => Welcome back, Test User!
+)
+
+2026-02-16 05:49:34 - Index Session: Array
+(
+    [user_id] => 15
+    [username] => testuser
+    [user_role] => customer
+    [success] => Welcome back, Test User!
+)
+
+2026-02-16 05:49:35 - Index Session: Array
+(
+    [user_id] => 15
+    [username] => testuser
+    [user_role] => customer
+    [success] => Welcome back, Test User!
+)
+
+2026-02-16 05:49:35 - Index Session: Array
+(
+    [user_id] => 15
+    [username] => testuser
+    [user_role] => customer
+    [success] => Welcome back, Test User!
+)
+
+2026-02-16 05:49:35 - Index Session: Array
+(
+    [user_id] => 15
+    [username] => testuser
+    [user_role] => customer
+    [success] => Welcome back, Test User!
+)
+
+2026-02-16 05:49:35 - Index Session: Array
+(
+    [user_id] => 15
+    [username] => testuser
+    [user_role] => customer
+    [success] => Welcome back, Test User!
+)
+
+2026-02-16 05:49:35 - Index Session: Array
+(
+    [user_id] => 15
+    [username] => testuser
+    [user_role] => customer
+    [success] => Welcome back, Test User!
+)
+
+2026-02-16 05:49:36 - Index Session: Array
+(
+    [user_id] => 15
+    [username] => testuser
+    [user_role] => customer
+    [success] => Welcome back, Test User!
+)
+
+2026-02-16 05:49:36 - Index Session: Array
+(
+    [user_id] => 15
+    [username] => testuser
+    [user_role] => customer
+    [success] => Welcome back, Test User!
+)
+
+2026-02-16 05:49:36 - Index Session: Array
+(
+    [user_id] => 15
+    [username] => testuser
+    [user_role] => customer
+    [success] => Welcome back, Test User!
+)
+
+2026-02-16 05:49:36 - Index Session: Array
+(
+    [user_id] => 15
+    [username] => testuser
+    [user_role] => customer
+    [success] => Welcome back, Test User!
+)
+
+2026-02-16 05:49:36 - Index Session: Array
+(
+    [user_id] => 15
+    [username] => testuser
+    [user_role] => customer
+    [success] => Welcome back, Test User!
+)
+
+2026-02-16 05:49:37 - Index Session: Array
+(
+    [user_id] => 15
+    [username] => testuser
+    [user_role] => customer
+    [success] => Welcome back, Test User!
+)
+
+2026-02-16 05:49:37 - Index Session: Array
+(
+    [user_id] => 15
+    [username] => testuser
+    [user_role] => customer
+    [success] => Welcome back, Test User!
+)
+
+2026-02-16 05:50:08 - Index Session: Array
+(
+    [user_id] => 15
+    [username] => testuser
+    [user_role] => customer
+    [success] => Welcome back, Test User!
+)
+
+2026-02-16 05:50:08 - Index Session: Array
+(
+    [user_id] => 15
+    [username] => testuser
+    [user_role] => customer
+    [success] => Welcome back, Test User!
+)
+
+2026-02-16 05:50:56 - Index Session: Array
+(
+    [user_id] => 15
+    [username] => testuser
+    [user_role] => customer
+    [success] => Welcome back, Test User!
+)
+
+2026-02-16 05:50:57 - Index Session: Array
+(
+    [user_id] => 15
+    [username] => testuser
+    [user_role] => customer
+    [success] => Welcome back, Test User!
+)
+
+2026-02-16 05:50:57 - Index Session: Array
+(
+    [user_id] => 15
+    [username] => testuser
+    [user_role] => customer
+    [success] => Welcome back, Test User!
+)
+
+2026-02-16 05:50:57 - Index Session: Array
+(
+    [user_id] => 15
+    [username] => testuser
+    [user_role] => customer
+    [success] => Welcome back, Test User!
+)
+
+2026-02-16 05:50:57 - Index Session: Array
+(
+    [user_id] => 15
+    [username] => testuser
+    [user_role] => customer
+    [success] => Welcome back, Test User!
+)
+
+2026-02-16 05:50:58 - Index Session: Array
+(
+    [user_id] => 15
+    [username] => testuser
+    [user_role] => customer
+    [success] => Welcome back, Test User!
+)
+
+2026-02-16 05:52:03 - Index Session: Array
+(
+    [user_id] => 15
+    [username] => testuser
+    [user_role] => customer
+    [success] => Welcome back, Test User!
+)
+
+2026-02-16 05:52:10 - Index Session: Array
+(
+    [user_id] => 15
+    [username] => testuser
+    [user_role] => customer
+    [success] => Welcome back, Test User!
+)
+
+2026-02-16 06:00:10 - Index Session: Array
+(
+    [user_id] => 15
+    [username] => testuser
+    [user_role] => customer
+    [success] => Welcome back, Test User!
+)
+
+2026-02-16 06:00:35 - Index Session: Array
+(
+    [user_id] => 15
+    [username] => testuser
+    [user_role] => customer
+    [success] => Welcome back, Test User!
+)
+
+2026-02-16 06:00:35 - Index Session: Array
+(
+    [user_id] => 15
+    [username] => testuser
+    [user_role] => customer
+    [success] => Welcome back, Test User!
+)
+
+2026-02-16 06:00:35 - Index Session: Array
+(
+    [user_id] => 15
+    [username] => testuser
+    [user_role] => customer
+    [success] => Welcome back, Test User!
+)
+
+2026-02-16 06:00:36 - Index Session: Array
+(
+    [user_id] => 15
+    [username] => testuser
+    [user_role] => customer
+    [success] => Welcome back, Test User!
+)
+
+2026-02-16 06:10:20 - Index Session: Array
+(
+    [user_id] => 15
+    [username] => testuser
+    [user_role] => customer
+    [success] => Welcome back, Test User!
+)
+
+2026-02-16 06:10:21 - Index Session: Array
+(
+    [user_id] => 15
+    [username] => testuser
+    [user_role] => customer
+    [success] => Welcome back, Test User!
+)
+
+2026-02-16 06:10:21 - Index Session: Array
+(
+    [user_id] => 15
+    [username] => testuser
+    [user_role] => customer
+    [success] => Welcome back, Test User!
+)
+
+2026-02-16 06:10:22 - Index Session: Array
+(
+    [user_id] => 15
+    [username] => testuser
+    [user_role] => customer
+    [success] => Welcome back, Test User!
+)
+
+2026-02-16 06:10:22 - Index Session: Array
+(
+    [user_id] => 15
+    [username] => testuser
+    [user_role] => customer
+    [success] => Welcome back, Test User!
+)
+
+2026-02-16 06:10:22 - Index Session: Array
+(
+    [user_id] => 15
+    [username] => testuser
+    [user_role] => customer
+    [success] => Welcome back, Test User!
+)
+
+2026-02-16 06:10:22 - Index Session: Array
+(
+    [user_id] => 15
+    [username] => testuser
+    [user_role] => customer
+    [success] => Welcome back, Test User!
+)
+
+2026-02-16 06:10:22 - Index Session: Array
+(
+    [user_id] => 15
+    [username] => testuser
+    [user_role] => customer
+    [success] => Welcome back, Test User!
+)
+
+2026-02-16 06:10:23 - Index Session: Array
+(
+    [user_id] => 15
+    [username] => testuser
+    [user_role] => customer
+    [success] => Welcome back, Test User!
+)
+
+2026-02-16 06:10:23 - Index Session: Array
+(
+    [user_id] => 15
+    [username] => testuser
+    [user_role] => customer
+    [success] => Welcome back, Test User!
+)
+
+2026-02-16 06:10:23 - Index Session: Array
+(
+    [user_id] => 15
+    [username] => testuser
+    [user_role] => customer
+    [success] => Welcome back, Test User!
+)
+
+2026-02-16 18:55:21 - Index Session: Array
+(
+    [user_id] => 15
+    [username] => testuser
+    [user_role] => customer
+    [success] => Welcome back, Test User!
+)
+
+2026-02-16 18:55:32 - Index Session: Array
+(
+    [user_id] => 15
+    [username] => testuser
+    [user_role] => customer
+    [success] => Welcome back, Test User!
+)
+
+2026-02-16 18:55:41 - Index Session: Array
+(
+    [user_id] => 15
+    [username] => testuser
+    [user_role] => customer
+    [success] => Welcome back, Test User!
+)
+
+2026-02-16 18:55:45 - Index Session: Array
+(
+    [user_id] => 15
+    [username] => testuser
+    [user_role] => customer
+    [success] => Welcome back, Test User!
+)
+
+2026-02-16 18:55:52 - Index Session: Array
+(
+    [user_id] => 15
+    [username] => testuser
+    [user_role] => customer
+    [success] => Welcome back, Test User!
+)
+
+2026-02-16 18:56:00 - Index Session: Array
+(
+    [user_id] => 15
+    [username] => testuser
+    [user_role] => customer
+    [success] => Welcome back, Test User!
+)
+
+2026-02-16 18:56:05 - Index Session: Array
+(
+    [user_id] => 15
+    [username] => testuser
+    [user_role] => customer
+    [success] => Welcome back, Test User!
+)
+
+2026-02-16 18:56:11 - Index Session: Array
+(
+)
+
+2026-02-17 16:09:05 - Index Session: Array
+(
+    [user_id] => 15
+    [username] => testuser
+    [user_role] => customer
+    [success] => Welcome back, Test User!
+)
+
+2026-02-17 16:09:16 - Index Session: Array
+(
+    [user_id] => 15
+    [username] => testuser
+    [user_role] => customer
+    [success] => Welcome back, Test User!
+)
+
+2026-02-17 16:09:17 - Index Session: Array
+(
+    [user_id] => 15
+    [username] => testuser
+    [user_role] => customer
+    [success] => Welcome back, Test User!
+)
+
+2026-02-17 16:09:18 - Index Session: Array
+(
+    [user_id] => 15
+    [username] => testuser
+    [user_role] => customer
+    [success] => Welcome back, Test User!
+)
+
+2026-02-17 16:12:52 - Index Session: Array
+(
+    [user_id] => 15
+    [username] => testuser
+    [user_role] => customer
+    [success] => Welcome back, Test User!
+)
+
+2026-02-17 16:12:53 - Index Session: Array
+(
+    [user_id] => 15
+    [username] => testuser
+    [user_role] => customer
+    [success] => Welcome back, Test User!
+)
+
+2026-02-17 16:12:55 - Index Session: Array
+(
+    [user_id] => 15
+    [username] => testuser
+    [user_role] => customer
+    [success] => Welcome back, Test User!
+)
+
+2026-02-17 16:12:56 - Index Session: Array
+(
+    [user_id] => 15
+    [username] => testuser
+    [user_role] => customer
+    [success] => Welcome back, Test User!
+)
+
+2026-02-17 16:12:57 - Index Session: Array
+(
+    [user_id] => 15
+    [username] => testuser
+    [user_role] => customer
+    [success] => Welcome back, Test User!
+)
+
+2026-02-17 16:12:57 - Index Session: Array
+(
+    [user_id] => 15
+    [username] => testuser
+    [user_role] => customer
+    [success] => Welcome back, Test User!
+)
+
+2026-02-17 16:12:58 - Index Session: Array
+(
+    [user_id] => 15
+    [username] => testuser
+    [user_role] => customer
+    [success] => Welcome back, Test User!
+)
+
+2026-02-17 16:12:58 - Index Session: Array
+(
+    [user_id] => 15
+    [username] => testuser
+    [user_role] => customer
+    [success] => Welcome back, Test User!
+)
+
+2026-02-17 16:12:58 - Index Session: Array
+(
+    [user_id] => 15
+    [username] => testuser
+    [user_role] => customer
+    [success] => Welcome back, Test User!
+)
+
+2026-02-17 16:12:59 - Index Session: Array
+(
+    [user_id] => 15
+    [username] => testuser
+    [user_role] => customer
+    [success] => Welcome back, Test User!
+)
+
+2026-02-17 16:12:59 - Index Session: Array
+(
+    [user_id] => 15
+    [username] => testuser
+    [user_role] => customer
+    [success] => Welcome back, Test User!
+)
+
+2026-02-17 16:12:59 - Index Session: Array
+(
+    [user_id] => 15
+    [username] => testuser
+    [user_role] => customer
+    [success] => Welcome back, Test User!
+)
+
+2026-02-17 16:13:00 - Index Session: Array
+(
+    [user_id] => 15
+    [username] => testuser
+    [user_role] => customer
+    [success] => Welcome back, Test User!
+)
+
+2026-02-17 16:13:00 - Index Session: Array
+(
+    [user_id] => 15
+    [username] => testuser
+    [user_role] => customer
+    [success] => Welcome back, Test User!
+)
+
+2026-02-17 16:13:00 - Index Session: Array
+(
+    [user_id] => 15
+    [username] => testuser
+    [user_role] => customer
+    [success] => Welcome back, Test User!
+)
+
+2026-02-17 16:13:00 - Index Session: Array
+(
+    [user_id] => 15
+    [username] => testuser
+    [user_role] => customer
+    [success] => Welcome back, Test User!
+)
+
+2026-02-17 16:13:01 - Index Session: Array
+(
+    [user_id] => 15
+    [username] => testuser
+    [user_role] => customer
+    [success] => Welcome back, Test User!
+)
+
+2026-02-17 16:13:01 - Index Session: Array
+(
+    [user_id] => 15
+    [username] => testuser
+    [user_role] => customer
+    [success] => Welcome back, Test User!
+)
+
+2026-02-17 16:13:01 - Index Session: Array
+(
+    [user_id] => 15
+    [username] => testuser
+    [user_role] => customer
+    [success] => Welcome back, Test User!
+)
+
+2026-02-17 16:13:43 - Index Session: Array
+(
+    [user_id] => 15
+    [username] => testuser
+    [user_role] => customer
+    [success] => Welcome back, Test User!
+)
+
+2026-02-17 16:13:43 - Index Session: Array
+(
+    [user_id] => 15
+    [username] => testuser
+    [user_role] => customer
+    [success] => Welcome back, Test User!
+)
+
+2026-02-17 16:13:43 - Index Session: Array
+(
+    [user_id] => 15
+    [username] => testuser
+    [user_role] => customer
+    [success] => Welcome back, Test User!
+)
+
+2026-02-17 16:14:35 - Index Session: Array
+(
+    [user_id] => 15
+    [username] => testuser
+    [user_role] => customer
+    [success] => Welcome back, Test User!
+)
+
+2026-02-17 16:14:38 - Index Session: Array
+(
+    [user_id] => 15
+    [username] => testuser
+    [user_role] => customer
+    [success] => Welcome back, Test User!
+)
+
+2026-02-17 16:15:48 - Index Session: Array
+(
+    [user_id] => 15
+    [username] => testuser
+    [user_role] => customer
+    [success] => Welcome back, Test User!
+)
+
+2026-02-17 16:15:48 - Index Session: Array
+(
+    [user_id] => 15
+    [username] => testuser
+    [user_role] => customer
+    [success] => Welcome back, Test User!
+)
+
+2026-02-17 16:15:49 - Index Session: Array
+(
+    [user_id] => 15
+    [username] => testuser
+    [user_role] => customer
+    [success] => Welcome back, Test User!
+)
+
+2026-02-17 16:15:49 - Index Session: Array
+(
+    [user_id] => 15
+    [username] => testuser
+    [user_role] => customer
+    [success] => Welcome back, Test User!
+)
+
+2026-02-17 16:15:49 - Index Session: Array
+(
+    [user_id] => 15
+    [username] => testuser
+    [user_role] => customer
+    [success] => Welcome back, Test User!
+)
+
+2026-02-17 16:15:49 - Index Session: Array
+(
+    [user_id] => 15
+    [username] => testuser
+    [user_role] => customer
+    [success] => Welcome back, Test User!
+)
+
+2026-02-17 16:15:49 - Index Session: Array
+(
+    [user_id] => 15
+    [username] => testuser
+    [user_role] => customer
+    [success] => Welcome back, Test User!
+)
+
+2026-02-17 16:15:50 - Index Session: Array
+(
+    [user_id] => 15
+    [username] => testuser
+    [user_role] => customer
+    [success] => Welcome back, Test User!
+)
+
+2026-02-17 16:15:50 - Index Session: Array
+(
+    [user_id] => 15
+    [username] => testuser
+    [user_role] => customer
+    [success] => Welcome back, Test User!
+)
+
+2026-02-17 16:15:50 - Index Session: Array
+(
+    [user_id] => 15
+    [username] => testuser
+    [user_role] => customer
+    [success] => Welcome back, Test User!
+)
+
+2026-02-17 16:15:50 - Index Session: Array
+(
+    [user_id] => 15
+    [username] => testuser
+    [user_role] => customer
+    [success] => Welcome back, Test User!
+)
+
+2026-02-17 16:15:51 - Index Session: Array
+(
+    [user_id] => 15
+    [username] => testuser
+    [user_role] => customer
+    [success] => Welcome back, Test User!
+)
+
+2026-02-17 16:15:51 - Index Session: Array
+(
+    [user_id] => 15
+    [username] => testuser
+    [user_role] => customer
+    [success] => Welcome back, Test User!
+)
+
+2026-02-17 16:15:52 - Index Session: Array
+(
+    [user_id] => 15
+    [username] => testuser
+    [user_role] => customer
+    [success] => Welcome back, Test User!
+)
+
+2026-02-17 16:15:54 - Index Session: Array
+(
+    [user_id] => 15
+    [username] => testuser
+    [user_role] => customer
+    [success] => Welcome back, Test User!
+)
+
+2026-02-17 16:17:13 - Index Session: Array
+(
+    [user_id] => 15
+    [username] => testuser
+    [user_role] => customer
+    [success] => Welcome back, Test User!
+)
+
+2026-02-17 16:17:13 - Index Session: Array
+(
+    [user_id] => 15
+    [username] => testuser
+    [user_role] => customer
+    [success] => Welcome back, Test User!
+)
+
+2026-02-17 16:17:13 - Index Session: Array
+(
+    [user_id] => 15
+    [username] => testuser
+    [user_role] => customer
+    [success] => Welcome back, Test User!
+)
+
+2026-02-17 16:17:13 - Index Session: Array
+(
+    [user_id] => 15
+    [username] => testuser
+    [user_role] => customer
+    [success] => Welcome back, Test User!
+)
+
+2026-02-17 16:17:14 - Index Session: Array
+(
+    [user_id] => 15
+    [username] => testuser
+    [user_role] => customer
+    [success] => Welcome back, Test User!
+)
+
+2026-02-17 16:17:14 - Index Session: Array
+(
+    [user_id] => 15
+    [username] => testuser
+    [user_role] => customer
+    [success] => Welcome back, Test User!
+)
+
+2026-02-17 16:17:14 - Index Session: Array
+(
+    [user_id] => 15
+    [username] => testuser
+    [user_role] => customer
+    [success] => Welcome back, Test User!
+)
+
+2026-02-17 16:17:14 - Index Session: Array
+(
+    [user_id] => 15
+    [username] => testuser
+    [user_role] => customer
+    [success] => Welcome back, Test User!
+)
+
+2026-02-17 16:17:15 - Index Session: Array
+(
+    [user_id] => 15
+    [username] => testuser
+    [user_role] => customer
+    [success] => Welcome back, Test User!
+)
+
+2026-02-17 16:17:15 - Index Session: Array
+(
+    [user_id] => 15
+    [username] => testuser
+    [user_role] => customer
+    [success] => Welcome back, Test User!
+)
+
+2026-02-17 16:17:15 - Index Session: Array
+(
+    [user_id] => 15
+    [username] => testuser
+    [user_role] => customer
+    [success] => Welcome back, Test User!
+)
+
+2026-02-17 16:17:15 - Index Session: Array
+(
+    [user_id] => 15
+    [username] => testuser
+    [user_role] => customer
+    [success] => Welcome back, Test User!
+)
+
+2026-02-17 16:17:15 - Index Session: Array
+(
+    [user_id] => 15
+    [username] => testuser
+    [user_role] => customer
+    [success] => Welcome back, Test User!
+)
+
+2026-02-17 16:17:16 - Index Session: Array
+(
+    [user_id] => 15
+    [username] => testuser
+    [user_role] => customer
+    [success] => Welcome back, Test User!
+)
+
+2026-02-17 16:17:16 - Index Session: Array
+(
+    [user_id] => 15
+    [username] => testuser
+    [user_role] => customer
+    [success] => Welcome back, Test User!
+)
+
+2026-02-17 16:17:16 - Index Session: Array
+(
+    [user_id] => 15
+    [username] => testuser
+    [user_role] => customer
+    [success] => Welcome back, Test User!
+)
+
+2026-02-17 16:17:16 - Index Session: Array
+(
+    [user_id] => 15
+    [username] => testuser
+    [user_role] => customer
+    [success] => Welcome back, Test User!
+)
+
+2026-02-17 16:17:16 - Index Session: Array
+(
+    [user_id] => 15
+    [username] => testuser
+    [user_role] => customer
+    [success] => Welcome back, Test User!
+)
+
+2026-02-17 16:17:17 - Index Session: Array
+(
+    [user_id] => 15
+    [username] => testuser
+    [user_role] => customer
+    [success] => Welcome back, Test User!
+)
+
+2026-02-17 16:17:17 - Index Session: Array
+(
+    [user_id] => 15
+    [username] => testuser
+    [user_role] => customer
+    [success] => Welcome back, Test User!
+)
+
+2026-02-17 16:17:17 - Index Session: Array
+(
+    [user_id] => 15
+    [username] => testuser
+    [user_role] => customer
+    [success] => Welcome back, Test User!
+)
+
+2026-02-17 16:17:17 - Index Session: Array
+(
+    [user_id] => 15
+    [username] => testuser
+    [user_role] => customer
+    [success] => Welcome back, Test User!
+)
+
+2026-02-17 16:17:18 - Index Session: Array
+(
+    [user_id] => 15
+    [username] => testuser
+    [user_role] => customer
+    [success] => Welcome back, Test User!
+)
+
+2026-02-17 16:17:18 - Index Session: Array
+(
+    [user_id] => 15
+    [username] => testuser
+    [user_role] => customer
+    [success] => Welcome back, Test User!
+)
+
+2026-02-17 16:17:18 - Index Session: Array
+(
+    [user_id] => 15
+    [username] => testuser
+    [user_role] => customer
+    [success] => Welcome back, Test User!
+)
+
+2026-02-17 16:18:02 - Index Session: Array
+(
+    [user_id] => 15
+    [username] => testuser
+    [user_role] => customer
+    [success] => Welcome back, Test User!
+)
+
+2026-02-17 16:18:17 - Index Session: Array
+(
+    [user_id] => 15
+    [username] => testuser
+    [user_role] => customer
+    [success] => Welcome back, Test User!
+)
+
+2026-02-17 16:18:29 - Index Session: Array
+(
+    [user_id] => 15
+    [username] => testuser
+    [user_role] => customer
+    [success] => Welcome back, Test User!
+)
+
+2026-02-17 16:20:17 - Index Session: Array
+(
+    [user_id] => 15
+    [username] => testuser
+    [user_role] => customer
+    [success] => Welcome back, Test User!
+)
+
+2026-02-17 16:20:19 - Index Session: Array
+(
+    [user_id] => 15
+    [username] => testuser
+    [user_role] => customer
+    [success] => Welcome back, Test User!
+)
+
+2026-02-17 16:20:19 - Index Session: Array
+(
+    [user_id] => 15
+    [username] => testuser
+    [user_role] => customer
+    [success] => Welcome back, Test User!
+)
+
+2026-02-17 16:20:19 - Index Session: Array
+(
+    [user_id] => 15
+    [username] => testuser
+    [user_role] => customer
+    [success] => Welcome back, Test User!
+)
+
+2026-02-17 16:20:35 - Index Session: Array
+(
+    [user_id] => 15
+    [username] => testuser
+    [user_role] => customer
+    [success] => Welcome back, Test User!
+)
+
+2026-02-17 16:21:17 - Index Session: Array
+(
+    [user_id] => 15
+    [username] => testuser
+    [user_role] => customer
+    [success] => Welcome back, Test User!
+)
+
+2026-02-17 16:22:14 - Index Session: Array
+(
+    [user_id] => 15
+    [username] => testuser
+    [user_role] => customer
+    [success] => Welcome back, Test User!
+)
+
+2026-02-17 16:22:17 - Index Session: Array
+(
+    [user_id] => 15
+    [username] => testuser
+    [user_role] => customer
+    [success] => Welcome back, Test User!
+)
+
+2026-02-17 16:22:18 - Index Session: Array
+(
+    [user_id] => 15
+    [username] => testuser
+    [user_role] => customer
+    [success] => Welcome back, Test User!
+)
+
+2026-02-17 16:22:18 - Index Session: Array
+(
+    [user_id] => 15
+    [username] => testuser
+    [user_role] => customer
+    [success] => Welcome back, Test User!
+)
+
+2026-02-17 16:22:18 - Index Session: Array
+(
+    [user_id] => 15
+    [username] => testuser
+    [user_role] => customer
+    [success] => Welcome back, Test User!
+)
+
+2026-02-17 16:22:18 - Index Session: Array
+(
+    [user_id] => 15
+    [username] => testuser
+    [user_role] => customer
+    [success] => Welcome back, Test User!
+)
+
+2026-02-17 16:22:18 - Index Session: Array
+(
+    [user_id] => 15
+    [username] => testuser
+    [user_role] => customer
+    [success] => Welcome back, Test User!
+)
+
+2026-02-17 16:22:18 - Index Session: Array
+(
+    [user_id] => 15
+    [username] => testuser
+    [user_role] => customer
+    [success] => Welcome back, Test User!
+)
+
+2026-02-17 16:22:19 - Index Session: Array
+(
+    [user_id] => 15
+    [username] => testuser
+    [user_role] => customer
+    [success] => Welcome back, Test User!
+)
+
+2026-02-17 16:22:19 - Index Session: Array
+(
+    [user_id] => 15
+    [username] => testuser
+    [user_role] => customer
+    [success] => Welcome back, Test User!
+)
+
+2026-02-17 16:22:19 - Index Session: Array
+(
+    [user_id] => 15
+    [username] => testuser
+    [user_role] => customer
+    [success] => Welcome back, Test User!
+)
+
+2026-02-17 16:22:19 - Index Session: Array
+(
+    [user_id] => 15
+    [username] => testuser
+    [user_role] => customer
+    [success] => Welcome back, Test User!
+)
+
+2026-02-17 16:22:19 - Index Session: Array
+(
+    [user_id] => 15
+    [username] => testuser
+    [user_role] => customer
+    [success] => Welcome back, Test User!
+)
+
+2026-02-17 16:22:20 - Index Session: Array
+(
+    [user_id] => 15
+    [username] => testuser
+    [user_role] => customer
+    [success] => Welcome back, Test User!
+)
+
+2026-02-17 16:22:20 - Index Session: Array
+(
+    [user_id] => 15
+    [username] => testuser
+    [user_role] => customer
+    [success] => Welcome back, Test User!
+)
+
+2026-02-17 16:22:20 - Index Session: Array
+(
+    [user_id] => 15
+    [username] => testuser
+    [user_role] => customer
+    [success] => Welcome back, Test User!
+)
+
+2026-02-17 16:22:20 - Index Session: Array
+(
+    [user_id] => 15
+    [username] => testuser
+    [user_role] => customer
+    [success] => Welcome back, Test User!
+)
+
+2026-02-17 16:22:20 - Index Session: Array
+(
+    [user_id] => 15
+    [username] => testuser
+    [user_role] => customer
+    [success] => Welcome back, Test User!
+)
+
+2026-02-17 16:22:21 - Index Session: Array
+(
+    [user_id] => 15
+    [username] => testuser
+    [user_role] => customer
+    [success] => Welcome back, Test User!
+)
+
+2026-02-17 16:22:21 - Index Session: Array
+(
+    [user_id] => 15
+    [username] => testuser
+    [user_role] => customer
+    [success] => Welcome back, Test User!
+)
+
+2026-02-17 16:22:21 - Index Session: Array
+(
+    [user_id] => 15
+    [username] => testuser
+    [user_role] => customer
+    [success] => Welcome back, Test User!
+)
+
+2026-02-17 16:22:21 - Index Session: Array
+(
+    [user_id] => 15
+    [username] => testuser
+    [user_role] => customer
+    [success] => Welcome back, Test User!
+)
+
+2026-02-17 16:22:23 - Index Session: Array
+(
+    [user_id] => 15
+    [username] => testuser
+    [user_role] => customer
+    [success] => Welcome back, Test User!
+)
+
+2026-02-17 16:22:25 - Index Session: Array
+(
+    [user_id] => 15
+    [username] => testuser
+    [user_role] => customer
+    [success] => Welcome back, Test User!
+)
+
+2026-02-17 16:22:54 - Index Session: Array
+(
+    [user_id] => 15
+    [username] => testuser
+    [user_role] => customer
+    [success] => Welcome back, Test User!
+)
+
+2026-02-17 16:23:01 - Index Session: Array
+(
+    [user_id] => 15
+    [username] => testuser
+    [user_role] => customer
+    [success] => Welcome back, Test User!
+)
+
+2026-02-17 16:23:59 - Index Session: Array
+(
+    [user_id] => 15
+    [username] => testuser
+    [user_role] => customer
+    [success] => Welcome back, Test User!
+)
+
+2026-02-17 16:24:23 - Index Session: Array
+(
+    [user_id] => 15
+    [username] => testuser
+    [user_role] => customer
+    [success] => Welcome back, Test User!
+)
+
+2026-02-17 16:24:39 - Index Session: Array
+(
+    [user_id] => 15
+    [username] => testuser
+    [user_role] => customer
+    [success] => Welcome back, Test User!
+)
+
+2026-02-17 16:25:17 - Index Session: Array
+(
+    [user_id] => 15
+    [username] => testuser
+    [user_role] => customer
+    [success] => Welcome back, Test User!
+)
+
+2026-02-17 16:26:22 - Index Session: Array
+(
+    [user_id] => 15
+    [username] => testuser
+    [user_role] => customer
+    [success] => Welcome back, Test User!
+)
+
+2026-02-17 16:26:23 - Index Session: Array
+(
+    [user_id] => 15
+    [username] => testuser
+    [user_role] => customer
+    [success] => Welcome back, Test User!
+)
+
+2026-02-17 16:26:23 - Index Session: Array
+(
+    [user_id] => 15
+    [username] => testuser
+    [user_role] => customer
+    [success] => Welcome back, Test User!
+)
+
+2026-02-17 16:26:23 - Index Session: Array
+(
+    [user_id] => 15
+    [username] => testuser
+    [user_role] => customer
+    [success] => Welcome back, Test User!
+)
+
+2026-02-17 16:26:24 - Index Session: Array
+(
+    [user_id] => 15
+    [username] => testuser
+    [user_role] => customer
+    [success] => Welcome back, Test User!
+)
+
+2026-02-17 16:26:24 - Index Session: Array
+(
+    [user_id] => 15
+    [username] => testuser
+    [user_role] => customer
+    [success] => Welcome back, Test User!
+)
+
+2026-02-17 16:26:24 - Index Session: Array
+(
+    [user_id] => 15
+    [username] => testuser
+    [user_role] => customer
+    [success] => Welcome back, Test User!
+)
+
+2026-02-17 16:26:24 - Index Session: Array
+(
+    [user_id] => 15
+    [username] => testuser
+    [user_role] => customer
+    [success] => Welcome back, Test User!
+)
+
+2026-02-17 16:26:24 - Index Session: Array
+(
+    [user_id] => 15
+    [username] => testuser
+    [user_role] => customer
+    [success] => Welcome back, Test User!
+)
+
+2026-02-17 16:26:25 - Index Session: Array
+(
+    [user_id] => 15
+    [username] => testuser
+    [user_role] => customer
+    [success] => Welcome back, Test User!
+)
+
+2026-02-17 16:29:00 - Index Session: Array
+(
+    [user_id] => 15
+    [username] => testuser
+    [user_role] => customer
+    [success] => Welcome back, Test User!
+)
+
+2026-02-17 16:29:01 - Index Session: Array
+(
+    [user_id] => 15
+    [username] => testuser
+    [user_role] => customer
+    [success] => Welcome back, Test User!
+)
+
+2026-02-17 16:29:01 - Index Session: Array
+(
+    [user_id] => 15
+    [username] => testuser
+    [user_role] => customer
+    [success] => Welcome back, Test User!
+)
+
+2026-02-17 16:29:01 - Index Session: Array
+(
+    [user_id] => 15
+    [username] => testuser
+    [user_role] => customer
+    [success] => Welcome back, Test User!
+)
+
+2026-02-17 16:29:01 - Index Session: Array
+(
+    [user_id] => 15
+    [username] => testuser
+    [user_role] => customer
+    [success] => Welcome back, Test User!
+)
+
+2026-02-17 16:29:02 - Index Session: Array
+(
+    [user_id] => 15
+    [username] => testuser
+    [user_role] => customer
+    [success] => Welcome back, Test User!
+)
+
+2026-02-17 16:29:05 - Index Session: Array
+(
+    [user_id] => 15
+    [username] => testuser
+    [user_role] => customer
+    [success] => Welcome back, Test User!
+)
+
+2026-02-17 16:29:05 - Index Session: Array
+(
+    [user_id] => 15
+    [username] => testuser
+    [user_role] => customer
+    [success] => Welcome back, Test User!
+)
+
+2026-02-17 16:31:05 - Index Session: Array
+(
+    [user_id] => 15
+    [username] => testuser
+    [user_role] => customer
+    [success] => Welcome back, Test User!
+)
+
+2026-02-17 16:31:43 - Index Session: Array
+(
+    [user_id] => 15
+    [username] => testuser
+    [user_role] => customer
+    [success] => Welcome back, Test User!
+)
+
+2026-02-17 16:34:38 - Index Session: Array
+(
+    [user_id] => 15
+    [username] => testuser
+    [user_role] => customer
+    [success] => Welcome back, Test User!
+)
+
+2026-02-17 16:35:29 - Index Session: Array
+(
+    [user_id] => 15
+    [username] => testuser
+    [user_role] => customer
+    [success] => Welcome back, Test User!
+)
+
+2026-02-17 16:35:35 - Index Session: Array
+(
+    [user_id] => 15
+    [username] => testuser
+    [user_role] => customer
+    [success] => Welcome back, Test User!
+)
+
+2026-02-17 16:35:40 - Index Session: Array
+(
+    [user_id] => 15
+    [username] => testuser
+    [user_role] => customer
+    [success] => Welcome back, Test User!
+)
+
+2026-02-17 16:35:44 - Index Session: Array
+(
+    [user_id] => 15
+    [username] => testuser
+    [user_role] => customer
+    [success] => Welcome back, Test User!
+)
+
+2026-02-17 16:35:48 - Index Session: Array
+(
+    [user_id] => 15
+    [username] => testuser
+    [user_role] => customer
+    [success] => Welcome back, Test User!
+)
+
+2026-02-17 16:35:53 - Index Session: Array
+(
+    [user_id] => 15
+    [username] => testuser
+    [user_role] => customer
+    [success] => Welcome back, Test User!
+)
+
+2026-02-17 16:36:15 - Index Session: Array
+(
+    [user_id] => 15
+    [username] => testuser
+    [user_role] => customer
+    [success] => Welcome back, Test User!
+)
+
+2026-02-17 16:38:03 - Index Session: Array
+(
+    [user_id] => 15
+    [username] => testuser
+    [user_role] => customer
+    [success] => Welcome back, Test User!
+)
+
+2026-02-17 16:38:15 - Index Session: Array
+(
+    [user_id] => 15
+    [username] => testuser
+    [user_role] => customer
+    [success] => Welcome back, Test User!
+)
+
+2026-02-17 16:39:09 - Index Session: Array
+(
+    [user_id] => 15
+    [username] => testuser
+    [user_role] => customer
+    [success] => Welcome back, Test User!
+)
+
+2026-02-17 16:40:44 - Index Session: Array
+(
+    [user_id] => 15
+    [username] => testuser
+    [user_role] => customer
+    [success] => Order placed successfully!
+)
+
+2026-02-17 16:40:51 - Index Session: Array
+(
+    [user_id] => 15
+    [username] => testuser
+    [user_role] => customer
+    [success] => Order placed successfully!
+)
+
+2026-02-17 16:41:22 - Index Session: Array
+(
+    [user_id] => 15
+    [username] => testuser
+    [user_role] => customer
+    [success] => Order placed successfully!
+)
+
+2026-02-17 16:42:07 - Index Session: Array
+(
+    [user_id] => 15
+    [username] => testuser
+    [user_role] => customer
+    [success] => Order placed successfully!
+)
+
+2026-02-17 16:52:27 - Index Session: Array
+(
+    [user_id] => 15
+    [username] => testuser
+    [user_role] => customer
+    [success] => Order placed successfully!
+)
+
+2026-02-17 16:52:47 - Index Session: Array
+(
+    [user_id] => 15
+    [username] => testuser
+    [user_role] => customer
+    [success] => Order placed successfully!
+)
+
+2026-02-17 16:53:35 - Index Session: Array
+(
+    [user_id] => 15
+    [username] => testuser
+    [user_role] => customer
+    [success] => Order placed successfully!
+)
+
+2026-02-17 16:53:37 - Index Session: Array
+(
+)
+
+2026-02-17 16:56:50 - Index Session: Array
+(
+    [user_id] => 15
+    [username] => testuser
+    [user_role] => customer
+    [success] => Welcome back, Test User!
+)
+
+2026-02-17 17:02:12 - Index Session: Array
+(
+    [user_id] => 15
+    [username] => testuser
+    [user_role] => customer
+    [admin_id] => 1
+    [admin_username] => admin
+    [admin_role] => admin
+    [success] => Product added
+)
+
+2026-02-17 17:02:31 - Index Session: Array
+(
+    [user_id] => 15
+    [username] => testuser
+    [user_role] => customer
+    [admin_id] => 1
+    [admin_username] => admin
+    [admin_role] => admin
+    [success] => Product added
+)
+
+2026-02-17 17:02:36 - Index Session: Array
+(
+    [user_id] => 15
+    [username] => testuser
+    [user_role] => customer
+    [admin_id] => 1
+    [admin_username] => admin
+    [admin_role] => admin
+    [success] => Product added
+)
+
+2026-02-17 17:04:43 - Index Session: Array
+(
+    [user_id] => 15
+    [username] => testuser
+    [user_role] => customer
+    [admin_id] => 1
+    [admin_username] => admin
+    [admin_role] => admin
+    [success] => Product added
+)
+
+2026-02-17 17:04:44 - Index Session: Array
+(
+    [user_id] => 15
+    [username] => testuser
+    [user_role] => customer
+    [admin_id] => 1
+    [admin_username] => admin
+    [admin_role] => admin
+    [success] => Product added
+)
+
+2026-02-17 17:04:50 - Index Session: Array
+(
+    [user_id] => 15
+    [username] => testuser
+    [user_role] => customer
+    [admin_id] => 1
+    [admin_username] => admin
+    [admin_role] => admin
+    [success] => Product added
+)
+
+2026-02-17 17:05:56 - Index Session: Array
+(
+    [user_id] => 15
+    [username] => testuser
+    [user_role] => customer
+    [admin_id] => 1
+    [admin_username] => admin
+    [admin_role] => admin
+    [success] => Product added
+)
+
+2026-02-17 17:18:51 - Index Session: Array
+(
+    [user_id] => 15
+    [username] => testuser
+    [user_role] => customer
+    [admin_id] => 1
+    [admin_username] => admin
+    [admin_role] => admin
+    [success] => Product deleted successfully
+)
+
+2026-02-17 17:19:42 - Index Session: Array
+(
+    [user_id] => 15
+    [username] => testuser
+    [user_role] => customer
+    [admin_id] => 1
+    [admin_username] => admin
+    [admin_role] => admin
+    [success] => Product deleted successfully
+)
+
+2026-02-17 17:20:20 - Index Session: Array
+(
+    [user_id] => 15
+    [username] => testuser
+    [user_role] => customer
+    [admin_id] => 1
+    [admin_username] => admin
+    [admin_role] => admin
+    [success] => Product deleted successfully
+)
+
+2026-02-17 17:23:53 - Index Session: Array
+(
+    [user_id] => 15
+    [username] => testuser
+    [user_role] => customer
+    [admin_id] => 1
+    [admin_username] => admin
+    [admin_role] => admin
+    [success] => Product deleted successfully
+)
+
+2026-02-17 17:24:12 - Index Session: Array
+(
+    [user_id] => 15
+    [username] => testuser
+    [user_role] => customer
+    [admin_id] => 1
+    [admin_username] => admin
+    [admin_role] => admin
+    [success] => Product deleted successfully
+)
+
+2026-02-17 17:26:08 - Index Session: Array
+(
+    [user_id] => 15
+    [username] => testuser
+    [user_role] => customer
+    [admin_id] => 1
+    [admin_username] => admin
+    [admin_role] => admin
+    [success] => Product deleted successfully
+)
+
+2026-02-17 17:26:32 - Index Session: Array
+(
+    [user_id] => 15
+    [username] => testuser
+    [user_role] => customer
+    [admin_id] => 1
+    [admin_username] => admin
+    [admin_role] => admin
+    [success] => Product deleted successfully
+)
+
+2026-02-17 17:26:39 - Index Session: Array
+(
+    [user_id] => 15
+    [username] => testuser
+    [user_role] => customer
+    [admin_id] => 1
+    [admin_username] => admin
+    [admin_role] => admin
+    [success] => Product deleted successfully
+)
+
+2026-02-17 17:27:08 - Index Session: Array
+(
+    [user_id] => 15
+    [username] => testuser
+    [user_role] => customer
+    [admin_id] => 1
+    [admin_username] => admin
+    [admin_role] => admin
+    [success] => Product deleted successfully
+)
+
+2026-02-17 17:27:51 - Index Session: Array
+(
+    [user_id] => 15
+    [username] => testuser
+    [user_role] => customer
+    [admin_id] => 1
+    [admin_username] => admin
+    [admin_role] => admin
+    [success] => Product deleted successfully
+)
+
+2026-02-17 17:30:12 - Index Session: Array
+(
+    [user_id] => 15
+    [username] => testuser
+    [user_role] => customer
+    [admin_id] => 1
+    [admin_username] => admin
+    [admin_role] => admin
+    [success] => Product deleted successfully
+)
+
+2026-02-17 17:30:19 - Index Session: Array
+(
+    [user_id] => 15
+    [username] => testuser
+    [user_role] => customer
+    [admin_id] => 1
+    [admin_username] => admin
+    [admin_role] => admin
+    [success] => Product deleted successfully
+)
+
+2026-02-17 17:30:38 - Index Session: Array
+(
+    [user_id] => 15
+    [username] => testuser
+    [user_role] => customer
+    [admin_id] => 1
+    [admin_username] => admin
+    [admin_role] => admin
+    [success] => Product deleted successfully
+)
+
+2026-02-17 17:30:46 - Index Session: Array
+(
+    [user_id] => 15
+    [username] => testuser
+    [user_role] => customer
+    [admin_id] => 1
+    [admin_username] => admin
+    [admin_role] => admin
+    [success] => Product deleted successfully
+)
+
+2026-02-17 17:31:05 - Index Session: Array
+(
+    [user_id] => 15
+    [username] => testuser
+    [user_role] => customer
+    [admin_id] => 1
+    [admin_username] => admin
+    [admin_role] => admin
+    [success] => Product deleted successfully
+)
+
+2026-02-17 17:32:16 - Index Session: Array
+(
+    [user_id] => 15
+    [username] => testuser
+    [user_role] => customer
+    [admin_id] => 1
+    [admin_username] => admin
+    [admin_role] => admin
+    [success] => Product deleted successfully
+)
+
+2026-02-17 17:33:11 - Index Session: Array
+(
+    [user_id] => 15
+    [username] => testuser
+    [user_role] => customer
+    [admin_id] => 1
+    [admin_username] => admin
+    [admin_role] => admin
+    [success] => Product deleted successfully
+)
+
+2026-02-17 17:34:18 - Index Session: Array
+(
+    [user_id] => 15
+    [username] => testuser
+    [user_role] => customer
+    [admin_id] => 1
+    [admin_username] => admin
+    [admin_role] => admin
+    [success] => Product deleted successfully
+)
+
+2026-02-17 17:34:28 - Index Session: Array
+(
+    [user_id] => 15
+    [username] => testuser
+    [user_role] => customer
+    [admin_id] => 1
+    [admin_username] => admin
+    [admin_role] => admin
+    [success] => Product deleted successfully
+)
+
+2026-02-17 17:34:45 - Index Session: Array
+(
+    [user_id] => 15
+    [username] => testuser
+    [user_role] => customer
+    [admin_id] => 1
+    [admin_username] => admin
+    [admin_role] => admin
+    [success] => Product deleted successfully
+)
+
+2026-02-17 17:35:13 - Index Session: Array
+(
+    [user_id] => 15
+    [username] => testuser
+    [user_role] => customer
+    [admin_id] => 1
+    [admin_username] => admin
+    [admin_role] => admin
+    [success] => Product deleted successfully
+)
+
+2026-02-17 17:39:56 - Index Session: Array
+(
+    [user_id] => 15
+    [username] => testuser
+    [user_role] => customer
+    [admin_id] => 1
+    [admin_username] => admin
+    [admin_role] => admin
+)
+
+2026-02-17 17:40:17 - Index Session: Array
+(
+    [user_id] => 15
+    [username] => testuser
+    [user_role] => customer
+    [admin_id] => 1
+    [admin_username] => admin
+    [admin_role] => admin
+)
+
+2026-02-17 17:42:17 - Index Session: Array
+(
+    [user_id] => 15
+    [username] => testuser
+    [user_role] => customer
+    [admin_id] => 1
+    [admin_username] => admin
+    [admin_role] => admin
+)
+
+2026-02-17 17:47:25 - Index Session: Array
+(
+    [user_id] => 15
+    [username] => testuser
+    [user_role] => customer
+    [admin_id] => 1
+    [admin_username] => admin
+    [admin_role] => admin
+)
+
+2026-02-17 17:47:37 - Index Session: Array
+(
+    [user_id] => 15
+    [username] => testuser
+    [user_role] => customer
+    [admin_id] => 1
+    [admin_username] => admin
+    [admin_role] => admin
+)
+
+2026-02-17 17:47:57 - Index Session: Array
+(
+    [user_id] => 15
+    [username] => testuser
+    [user_role] => customer
+    [admin_id] => 1
+    [admin_username] => admin
+    [admin_role] => admin
+)
+
+2026-02-17 17:48:00 - Index Session: Array
+(
+    [user_id] => 15
+    [username] => testuser
+    [user_role] => customer
+    [admin_id] => 1
+    [admin_username] => admin
+    [admin_role] => admin
+)
+
+2026-02-17 17:48:08 - Index Session: Array
+(
+    [user_id] => 15
+    [username] => testuser
+    [user_role] => customer
+    [admin_id] => 1
+    [admin_username] => admin
+    [admin_role] => admin
+)
+
+2026-02-17 17:48:17 - Index Session: Array
+(
+    [user_id] => 15
+    [username] => testuser
+    [user_role] => customer
+    [admin_id] => 1
+    [admin_username] => admin
+    [admin_role] => admin
+)
+
+2026-02-17 17:49:35 - Index Session: Array
+(
+    [user_id] => 15
+    [username] => testuser
+    [user_role] => customer
+    [admin_id] => 1
+    [admin_username] => admin
+    [admin_role] => admin
+)
+
+2026-02-17 17:51:07 - Index Session: Array
+(
+    [user_id] => 15
+    [username] => testuser
+    [user_role] => customer
+    [admin_id] => 1
+    [admin_username] => admin
+    [admin_role] => admin
+)
+
+2026-02-17 17:51:24 - Index Session: Array
+(
+    [user_id] => 15
+    [username] => testuser
+    [user_role] => customer
+    [admin_id] => 1
+    [admin_username] => admin
+    [admin_role] => admin
+)
+
+2026-02-17 17:51:40 - Index Session: Array
+(
+    [user_id] => 15
+    [username] => testuser
+    [user_role] => customer
+    [admin_id] => 1
+    [admin_username] => admin
+    [admin_role] => admin
+)
+
+2026-02-17 17:52:46 - Index Session: Array
+(
+    [user_id] => 15
+    [username] => testuser
+    [user_role] => customer
+    [admin_id] => 1
+    [admin_username] => admin
+    [admin_role] => admin
+)
+
+2026-02-17 17:55:11 - Index Session: Array
+(
+    [user_id] => 15
+    [username] => testuser
+    [user_role] => customer
+    [admin_id] => 1
+    [admin_username] => admin
+    [admin_role] => admin
+)
+
+2026-02-17 17:57:32 - Index Session: Array
+(
+    [user_id] => 15
+    [username] => testuser
+    [user_role] => customer
+    [admin_id] => 1
+    [admin_username] => admin
+    [admin_role] => admin
+)
+
+2026-02-17 17:58:54 - Index Session: Array
+(
+    [user_id] => 15
+    [username] => testuser
+    [user_role] => customer
+    [admin_id] => 1
+    [admin_username] => admin
+    [admin_role] => admin
+)
+
+2026-02-17 17:59:16 - Index Session: Array
+(
+    [user_id] => 15
+    [username] => testuser
+    [user_role] => customer
+    [admin_id] => 1
+    [admin_username] => admin
+    [admin_role] => admin
+)
+
+2026-02-17 18:08:53 - Index Session: Array
+(
+    [user_id] => 15
+    [username] => testuser
+    [user_role] => customer
+    [admin_id] => 1
+    [admin_username] => admin
+    [admin_role] => admin
+)
+
+2026-02-18 05:16:07 - Index Session: Array
+(
+    [user_id] => 15
+    [username] => testuser
+    [user_role] => customer
+    [success] => Welcome back, Test User!
+)
+
+2026-02-18 05:19:25 - Index Session: Array
+(
+    [user_id] => 15
+    [username] => testuser
+    [user_role] => customer
+    [success] => Welcome back, Test User!
+)
+
+2026-02-18 05:25:41 - Index Session: Array
+(
+    [user_id] => 15
+    [username] => testuser
+    [user_role] => customer
+    [success] => Welcome back, Test User!
+)
+
+2026-02-18 05:32:09 - Index Session: Array
+(
+    [user_id] => 15
+    [username] => testuser
+    [user_role] => customer
+    [success] => Welcome back, Test User!
+)
+
+2026-02-18 05:33:38 - Index Session: Array
+(
+    [user_id] => 15
+    [username] => testuser
+    [user_role] => customer
+    [success] => Welcome back, Test User!
+)
+
+2026-02-18 05:34:09 - Index Session: Array
+(
+    [user_id] => 15
+    [username] => testuser
+    [user_role] => customer
+    [success] => Welcome back, Test User!
+)
+
+2026-02-18 05:36:05 - Index Session: Array
+(
+    [user_id] => 15
+    [username] => testuser
+    [user_role] => customer
+    [success] => Welcome back, Test User!
+)
+
+2026-02-18 05:39:06 - Index Session: Array
+(
+    [user_id] => 15
+    [username] => testuser
+    [user_role] => customer
+    [success] => Welcome back, Test User!
+)
+
+2026-02-18 05:39:22 - Index Session: Array
+(
+    [user_id] => 15
+    [username] => testuser
+    [user_role] => customer
+    [success] => Welcome back, Test User!
+)
+
+2026-02-18 05:44:00 - Index Session: Array
+(
+    [user_id] => 15
+    [username] => testuser
+    [user_role] => customer
+    [success] => Welcome back, Test User!
+)
+
+2026-02-18 05:44:06 - Index Session: Array
+(
+    [user_id] => 15
+    [username] => testuser
+    [user_role] => customer
+    [success] => Welcome back, Test User!
+)
+
+2026-02-18 05:44:26 - Index Session: Array
+(
+    [user_id] => 15
+    [username] => testuser
+    [user_role] => customer
+    [success] => Welcome back, Test User!
+)
+
+2026-02-18 05:47:12 - Index Session: Array
+(
+    [user_id] => 15
+    [username] => testuser
+    [user_role] => customer
+    [success] => Welcome back, Test User!
+)
+
+2026-02-18 05:47:49 - Index Session: Array
+(
+    [user_id] => 15
+    [username] => testuser
+    [user_role] => customer
+    [success] => Welcome back, Test User!
+)
+
+2026-02-18 05:52:03 - Index Session: Array
+(
+    [user_id] => 15
+    [username] => testuser
+    [user_role] => customer
+    [success] => Welcome back, Test User!
+)
+
+2026-02-18 05:52:04 - Index Session: Array
+(
+    [user_id] => 15
+    [username] => testuser
+    [user_role] => customer
+    [success] => Welcome back, Test User!
+)
+
+2026-02-18 05:52:04 - Index Session: Array
+(
+    [user_id] => 15
+    [username] => testuser
+    [user_role] => customer
+    [success] => Welcome back, Test User!
+)
+
+2026-02-18 05:52:04 - Index Session: Array
+(
+    [user_id] => 15
+    [username] => testuser
+    [user_role] => customer
+    [success] => Welcome back, Test User!
+)
+
+2026-02-18 05:52:04 - Index Session: Array
+(
+    [user_id] => 15
+    [username] => testuser
+    [user_role] => customer
+    [success] => Welcome back, Test User!
+)
+
+2026-02-18 05:52:05 - Index Session: Array
+(
+    [user_id] => 15
+    [username] => testuser
+    [user_role] => customer
+    [success] => Welcome back, Test User!
+)
+
+2026-02-18 05:58:25 - Index Session: Array
+(
+    [user_id] => 15
+    [username] => testuser
+    [user_role] => customer
+    [success] => Welcome back, Test User!
+)
+
+2026-02-18 05:58:40 - Index Session: Array
+(
+    [user_id] => 15
+    [username] => testuser
+    [user_role] => customer
+    [success] => Welcome back, Test User!
+)
+
+2026-02-18 05:59:16 - Index Session: Array
+(
+    [user_id] => 15
+    [username] => testuser
+    [user_role] => customer
+    [success] => Welcome back, Test User!
+)
+
+2026-02-18 05:59:19 - Index Session: Array
+(
+    [user_id] => 15
+    [username] => testuser
+    [user_role] => customer
+    [success] => Welcome back, Test User!
+)
+
+2026-02-18 06:00:30 - Index Session: Array
+(
+    [user_id] => 15
+    [username] => testuser
+    [user_role] => customer
+    [success] => Welcome back, Test User!
+)
+
+2026-02-18 06:05:17 - Index Session: Array
+(
+    [user_id] => 15
+    [username] => testuser
+    [user_role] => customer
+)
+
+2026-02-18 16:21:34 - Index Session: Array
+(
+    [info] => Demo Link: <a href='http://localhost/shopsphere/reset-password.php?email=harshmavadiya1298%40gmail.com&token=8cdd0e220b635d754586d197aedbe519cdc808c8391e416fdc7021dba993aad7'>Click here to reset (Simulation)</a>
+)
+
+2026-02-18 16:30:15 - Index Session: Array
+(
+    [info] => Demo Link: <a href='http://localhost/shopsphere/reset-password.php?email=harshmavadiya1298%40gmail.com&token=8cdd0e220b635d754586d197aedbe519cdc808c8391e416fdc7021dba993aad7'>Click here to reset (Simulation)</a>
+    [user_id] => 2
+    [username] => john_doe
+    [user_role] => customer
+    [success] => Welcome back, John Doe!
+)
+
+2026-02-18 16:32:34 - Index Session: Array
+(
+    [info] => Demo Link: <a href='http://localhost/shopsphere/reset-password.php?email=harshmavadiya1298%40gmail.com&token=8cdd0e220b635d754586d197aedbe519cdc808c8391e416fdc7021dba993aad7'>Click here to reset (Simulation)</a>
+    [user_id] => 2
+    [username] => john_doe
+    [user_role] => customer
+    [success] => Welcome back, John Doe!
+)
+
+2026-02-18 16:33:58 - Index Session: Array
+(
+    [info] => Demo Link: <a href='http://localhost/shopsphere/reset-password.php?email=harshmavadiya1298%40gmail.com&token=8cdd0e220b635d754586d197aedbe519cdc808c8391e416fdc7021dba993aad7'>Click here to reset (Simulation)</a>
+    [user_id] => 2
+    [username] => john_doe
+    [user_role] => customer
+    [success] => Welcome back, John Doe!
+)
+
+2026-02-18 16:34:02 - Index Session: Array
+(
+    [info] => Demo Link: <a href='http://localhost/shopsphere/reset-password.php?email=harshmavadiya1298%40gmail.com&token=8cdd0e220b635d754586d197aedbe519cdc808c8391e416fdc7021dba993aad7'>Click here to reset (Simulation)</a>
+    [user_id] => 2
+    [username] => john_doe
+    [user_role] => customer
+    [success] => Welcome back, John Doe!
+)
+
+2026-02-18 16:34:04 - Index Session: Array
+(
+    [info] => Demo Link: <a href='http://localhost/shopsphere/reset-password.php?email=harshmavadiya1298%40gmail.com&token=8cdd0e220b635d754586d197aedbe519cdc808c8391e416fdc7021dba993aad7'>Click here to reset (Simulation)</a>
+    [user_id] => 2
+    [username] => john_doe
+    [user_role] => customer
+    [success] => Welcome back, John Doe!
+)
+
+2026-02-18 16:34:06 - Index Session: Array
+(
+    [info] => Demo Link: <a href='http://localhost/shopsphere/reset-password.php?email=harshmavadiya1298%40gmail.com&token=8cdd0e220b635d754586d197aedbe519cdc808c8391e416fdc7021dba993aad7'>Click here to reset (Simulation)</a>
+    [user_id] => 2
+    [username] => john_doe
+    [user_role] => customer
+    [success] => Welcome back, John Doe!
+)
+
+2026-02-18 16:34:09 - Index Session: Array
+(
+)
+
+2026-02-18 16:34:16 - Index Session: Array
+(
+    [user_id] => 2
+    [username] => john_doe
+    [user_role] => customer
+    [success] => Welcome back, John Doe!
+)
+
+2026-02-18 16:34:27 - Index Session: Array
+(
+    [user_id] => 2
+    [username] => john_doe
+    [user_role] => customer
+    [success] => Welcome back, John Doe!
+)
+
+2026-02-18 16:34:34 - Index Session: Array
+(
+)
+
+2026-02-18 16:34:47 - Index Session: Array
+(
+    [admin_id] => 1
+    [admin_username] => admin
+    [admin_role] => admin
+    [success] => Welcome back, Admin Administrator!
+)
+
+2026-02-18 16:34:57 - Index Session: Array
+(
+    [admin_id] => 1
+    [admin_username] => admin
+    [admin_role] => admin
+    [user_id] => 2
+    [username] => john_doe
+    [user_role] => customer
+    [success] => Welcome back, John Doe!
+)
+
+2026-02-18 16:35:03 - Index Session: Array
+(
+    [admin_id] => 1
+    [admin_username] => admin
+    [admin_role] => admin
+    [user_id] => 2
+    [username] => john_doe
+    [user_role] => customer
+    [success] => Welcome back, John Doe!
+)
+
+2026-02-18 16:45:22 - Index Session: Array
+(
+    [admin_id] => 1
+    [admin_username] => admin
+    [admin_role] => admin
+)
+
+2026-02-18 16:45:31 - Index Session: Array
+(
+    [admin_id] => 1
+    [admin_username] => admin
+    [admin_role] => admin
+    [user_id] => 15
+    [username] => testuser
+    [user_role] => customer
+    [success] => Welcome back, Test User!
+)
+
+2026-02-18 16:45:47 - Index Session: Array
+(
+    [admin_id] => 1
+    [admin_username] => admin
+    [admin_role] => admin
+)
+
+2026-02-18 16:45:55 - Index Session: Array
+(
+    [admin_id] => 1
+    [admin_username] => admin
+    [admin_role] => admin
+    [user_id] => 2
+    [username] => john_doe
+    [user_role] => customer
+    [success] => Welcome back, John Doe!
+)
+
+2026-02-18 16:46:11 - Index Session: Array
+(
+    [admin_id] => 1
+    [admin_username] => admin
+    [admin_role] => admin
+    [user_id] => 2
+    [username] => john_doe
+    [user_role] => customer
+)
+
+2026-02-18 16:46:42 - Index Session: Array
+(
+    [admin_id] => 1
+    [admin_username] => admin
+    [admin_role] => admin
+    [user_id] => 2
+    [username] => john_doe
+    [user_role] => customer
+)
+
+2026-02-18 16:47:09 - Index Session: Array
+(
+    [admin_id] => 1
+    [admin_username] => admin
+    [admin_role] => admin
+    [user_id] => 2
+    [username] => john_doe
+    [user_role] => customer
+)
+
+2026-02-18 16:48:55 - Index Session: Array
+(
+    [admin_id] => 1
+    [admin_username] => admin
+    [admin_role] => admin
+    [user_id] => 2
+    [username] => john_doe
+    [user_role] => customer
+    [compare] => Array
+        (
+            [0] => 7
+        )
+
+    [success] => Review approved
+)
+
+2026-02-18 17:02:05 - Index Session: Array
+(
+    [admin_id] => 1
+    [admin_username] => admin
+    [admin_role] => admin
+    [user_id] => 2
+    [username] => john_doe
+    [user_role] => customer
+    [compare] => Array
+        (
+            [0] => 7
+        )
+
+    [success] => Order placed successfully!
+)
+
+2026-02-18 17:02:32 - Index Session: Array
+(
+    [admin_id] => 1
+    [admin_username] => admin
+    [admin_role] => admin
+    [user_id] => 2
+    [username] => john_doe
+    [user_role] => customer
+    [compare] => Array
+        (
+            [0] => 7
+        )
+
+    [success] => Order placed successfully!
+)
+
+2026-02-18 17:22:16 - Index Session: Array
+(
+    [admin_id] => 1
+    [admin_username] => admin
+    [admin_role] => admin
+    [user_id] => 2
+    [username] => john_doe
+    [user_role] => customer
+    [compare] => Array
+        (
+            [0] => 7
+        )
+
+)
+
+2026-02-18 17:36:16 - Index Session: Array
+(
+    [admin_id] => 1
+    [admin_username] => admin
+    [admin_role] => admin
+    [user_id] => 2
+    [username] => john_doe
+    [user_role] => customer
+    [compare] => Array
+        (
+            [0] => 7
+        )
+
+)
+
+2026-02-18 17:36:26 - Index Session: Array
+(
+    [admin_id] => 1
+    [admin_username] => admin
+    [admin_role] => admin
+    [user_id] => 2
+    [username] => john_doe
+    [user_role] => customer
+    [compare] => Array
+        (
+            [0] => 7
+        )
+
+)
+
+2026-02-18 17:38:56 - Index Session: Array
+(
+    [admin_id] => 1
+    [admin_username] => admin
+    [admin_role] => admin
+    [user_id] => 2
+    [username] => john_doe
+    [user_role] => customer
+    [compare] => Array
+        (
+            [0] => 7
+        )
+
+)
+
+2026-02-18 17:41:03 - Index Session: Array
+(
+    [admin_id] => 1
+    [admin_username] => admin
+    [admin_role] => admin
+    [user_id] => 2
+    [username] => john_doe
+    [user_role] => customer
+    [compare] => Array
+        (
+            [0] => 7
+        )
+
+)
+
+2026-02-18 17:43:52 - Index Session: Array
+(
+    [admin_id] => 1
+    [admin_username] => admin
+    [admin_role] => admin
+    [user_id] => 2
+    [username] => john_doe
+    [user_role] => customer
+    [compare] => Array
+        (
+            [0] => 7
+        )
+
+)
+
+2026-02-18 17:58:00 - Index Session: Array
+(
+    [admin_id] => 1
+    [admin_username] => admin
+    [admin_role] => admin
+    [user_id] => 2
+    [username] => john_doe
+    [user_role] => customer
+    [compare] => Array
+        (
+            [0] => 7
+        )
+
+)
+
+2026-02-19 15:50:01 - Index Session: Array
+(
+    [admin_id] => 1
+    [admin_username] => admin
+    [admin_role] => admin
+    [success] => Welcome back, John Doe!
+    [user_id] => 2
+    [username] => john_doe
+    [user_role] => customer
+)
+
+2026-02-19 15:58:53 - Index Session: Array
+(
+    [admin_id] => 1
+    [admin_username] => admin
+    [admin_role] => admin
+    [user_id] => 2
+    [username] => john_doe
+    [user_role] => customer
+)
+
+2026-02-20 04:52:16 - Index Session: Array
+(
+    [user_id] => 2
+    [username] => john_doe
+    [user_role] => customer
+    [success] => Welcome back, John Doe!
+)
+
+2026-02-20 05:21:23 - Index Session: Array
+(
+    [user_id] => 2
+    [username] => john_doe
+    [user_role] => customer
+    [admin_id] => 1
+    [admin_username] => admin
+    [admin_role] => admin
+)
+
+2026-02-20 05:24:41 - Index Session: Array
+(
+    [user_id] => 2
+    [username] => john_doe
+    [user_role] => customer
+    [admin_id] => 1
+    [admin_username] => admin
+    [admin_role] => admin
+)
+
+2026-02-20 05:24:53 - Index Session: Array
+(
+    [user_id] => 2
+    [username] => john_doe
+    [user_role] => customer
+    [admin_id] => 1
+    [admin_username] => admin
+    [admin_role] => admin
+)
+
+2026-02-20 05:24:59 - Index Session: Array
+(
+    [admin_id] => 1
+    [admin_username] => admin
+    [admin_role] => admin
+)
+
+2026-02-20 05:29:28 - Index Session: Array
+(
+    [admin_id] => 1
+    [admin_username] => admin
+    [admin_role] => super_admin
+    [admin_logged_in] => 1
+    [admin_name] => Super Admin
+    [user_id] => 2
+    [username] => john_doe
+    [user_role] => customer
+    [success] => Welcome back, John Doe!
+)
+
+2026-02-20 05:33:37 - Index Session: Array
+(
+    [admin_id] => 1
+    [admin_username] => admin
+    [admin_role] => super_admin
+    [admin_logged_in] => 1
+    [admin_name] => Super Admin
+    [user_id] => 2
+    [username] => john_doe
+    [user_role] => customer
+)
+
+2026-02-20 05:33:43 - Index Session: Array
+(
+    [admin_id] => 1
+    [admin_username] => admin
+    [admin_role] => super_admin
+    [admin_logged_in] => 1
+    [admin_name] => Super Admin
+)
+
+2026-02-20 05:34:23 - Index Session: Array
+(
+)
+
+2026-02-20 05:39:42 - Index Session: Array
+(
+    [admin_id] => 1
+    [admin_username] => admin
+    [admin_role] => super_admin
+    [csrf_token] => 19cbe77e5fea82e662fe31736acac8244016decae2c88e4a751d9927a407c77b
+    [admin_logged_in] => 1
+    [admin_name] => Super Admin
+    [user_id] => 2
+    [username] => john_doe
+    [user_role] => customer
+    [success] => Welcome back, John Doe!
+)
+
+2026-02-20 05:39:55 - Index Session: Array
+(
+    [admin_id] => 1
+    [admin_username] => admin
+    [admin_role] => super_admin
+    [csrf_token] => 19cbe77e5fea82e662fe31736acac8244016decae2c88e4a751d9927a407c77b
+    [admin_logged_in] => 1
+    [admin_name] => Super Admin
+    [user_id] => 2
+    [username] => john_doe
+    [user_role] => customer
+    [success] => Welcome back, John Doe!
+)
+
+2026-02-20 15:49:07 - Index Session: Array
+(
+    [admin_id] => 1
+    [admin_username] => admin
+    [admin_role] => super_admin
+    [success] => Welcome back, John Doe!
+    [csrf_token] => 8ea93641efb0b51e5e24904feeb6ace4db8b9db8bc599735ff4f060c68717a13
+    [admin_logged_in] => 1
+    [admin_name] => Super Admin
+    [user_id] => 2
+    [username] => john_doe
+    [user_role] => customer
+)
+
+2026-02-20 15:50:28 - Index Session: Array
+(
+    [admin_id] => 1
+    [admin_username] => admin
+    [admin_role] => super_admin
+    [csrf_token] => 8ea93641efb0b51e5e24904feeb6ace4db8b9db8bc599735ff4f060c68717a13
+    [admin_logged_in] => 1
+    [admin_name] => Super Admin
+    [user_id] => 2
+    [username] => john_doe
+    [user_role] => customer
+)
+
+2026-02-20 16:02:41 - Index Session: Array
+(
+    [admin_id] => 1
+    [admin_username] => admin
+    [admin_role] => super_admin
+    [csrf_token] => 8ea93641efb0b51e5e24904feeb6ace4db8b9db8bc599735ff4f060c68717a13
+    [admin_logged_in] => 1
+    [admin_name] => Super Admin
+    [user_id] => 2
+    [username] => john_doe
+    [user_role] => customer
+)
+
+2026-02-20 16:15:08 - Index Session: Array
+(
+    [admin_id] => 1
+    [admin_username] => admin
+    [admin_role] => super_admin
+    [csrf_token] => 8ea93641efb0b51e5e24904feeb6ace4db8b9db8bc599735ff4f060c68717a13
+    [admin_logged_in] => 1
+    [admin_name] => Super Admin
+    [user_id] => 2
+    [username] => john_doe
+    [user_role] => customer
+)
+
+2026-02-20 16:15:12 - Index Session: Array
+(
+    [admin_id] => 1
+    [admin_username] => admin
+    [admin_role] => super_admin
+    [csrf_token] => 8ea93641efb0b51e5e24904feeb6ace4db8b9db8bc599735ff4f060c68717a13
+    [admin_logged_in] => 1
+    [admin_name] => Super Admin
+)
+
+2026-02-20 16:18:08 - Index Session: Array
+(
+    [admin_id] => 1
+    [admin_username] => admin
+    [admin_role] => admin
+    [csrf_token] => 8ea93641efb0b51e5e24904feeb6ace4db8b9db8bc599735ff4f060c68717a13
+    [admin_logged_in] => 1
+    [admin_name] => Super Admin
+)
+
+2026-02-20 16:18:16 - Index Session: Array
+(
+    [admin_id] => 1
+    [admin_username] => admin
+    [admin_role] => admin
+    [csrf_token] => 8ea93641efb0b51e5e24904feeb6ace4db8b9db8bc599735ff4f060c68717a13
+    [admin_logged_in] => 1
+    [admin_name] => Super Admin
+)
+
+2026-02-20 16:23:17 - Index Session: Array
+(
+    [admin_username] => admin
+    [csrf_token] => 8ea93641efb0b51e5e24904feeb6ace4db8b9db8bc599735ff4f060c68717a13
+    [user_id] => 17
+    [username] => Administrator
+    [user_role] => customer
+    [success] => Welcome back, raj mavadiya!
+)
+
+2026-02-20 16:23:59 - Index Session: Array
+(
+    [admin_username] => admin
+    [csrf_token] => 8ea93641efb0b51e5e24904feeb6ace4db8b9db8bc599735ff4f060c68717a13
+    [user_id] => 17
+    [username] => Administrator
+    [user_role] => customer
+    [success] => Welcome back, raj mavadiya!
+)
+
+2026-02-20 16:24:00 - Index Session: Array
+(
+    [admin_username] => admin
+    [csrf_token] => 8ea93641efb0b51e5e24904feeb6ace4db8b9db8bc599735ff4f060c68717a13
+    [user_id] => 17
+    [username] => Administrator
+    [user_role] => customer
+    [success] => Welcome back, raj mavadiya!
+)
+
+2026-02-20 16:24:00 - Index Session: Array
+(
+    [admin_username] => admin
+    [csrf_token] => 8ea93641efb0b51e5e24904feeb6ace4db8b9db8bc599735ff4f060c68717a13
+    [user_id] => 17
+    [username] => Administrator
+    [user_role] => customer
+    [success] => Welcome back, raj mavadiya!
+)
+
+2026-02-20 16:24:01 - Index Session: Array
+(
+    [admin_username] => admin
+    [csrf_token] => 8ea93641efb0b51e5e24904feeb6ace4db8b9db8bc599735ff4f060c68717a13
+    [user_id] => 17
+    [username] => Administrator
+    [user_role] => customer
+    [success] => Welcome back, raj mavadiya!
+)
+
+2026-02-20 16:24:07 - Index Session: Array
+(
+    [admin_username] => admin
+    [csrf_token] => 8ea93641efb0b51e5e24904feeb6ace4db8b9db8bc599735ff4f060c68717a13
+    [user_id] => 17
+    [username] => Administrator
+    [user_role] => customer
+    [success] => Welcome back, raj mavadiya!
+)
+
+2026-02-20 16:24:10 - Index Session: Array
+(
+    [admin_username] => admin
+    [csrf_token] => 8ea93641efb0b51e5e24904feeb6ace4db8b9db8bc599735ff4f060c68717a13
+    [user_id] => 17
+    [username] => Administrator
+    [user_role] => customer
+    [success] => Welcome back, raj mavadiya!
+)
+
+2026-02-20 16:24:12 - Index Session: Array
+(
+    [admin_username] => admin
+    [csrf_token] => 8ea93641efb0b51e5e24904feeb6ace4db8b9db8bc599735ff4f060c68717a13
+    [user_id] => 17
+    [username] => Administrator
+    [user_role] => customer
+    [success] => Welcome back, raj mavadiya!
+)
+
+2026-02-20 16:24:15 - Index Session: Array
+(
+)
+
+2026-02-20 16:43:37 - Index Session: Array
+(
+    [admin_id] => 1
+    [admin_username] => admin
+    [admin_role] => admin
+    [csrf_token] => 5c0a7124782dc2bcc711ab3c262d468407baf27b90ec0abaa134ac6dd8fd3771
+    [user_id] => 15
+    [username] => testuser
+    [user_role] => customer
+    [success] => Welcome back, Test User!
+)
+
+2026-02-20 16:48:18 - Index Session: Array
+(
+    [admin_id] => 1
+    [admin_username] => admin
+    [admin_role] => admin
+    [csrf_token] => 5c0a7124782dc2bcc711ab3c262d468407baf27b90ec0abaa134ac6dd8fd3771
+    [user_id] => 15
+    [username] => testuser
+    [user_role] => customer
+    [success] => Welcome back, Test User!
+)
+
+2026-02-20 16:48:19 - Index Session: Array
+(
+    [admin_id] => 1
+    [admin_username] => admin
+    [admin_role] => admin
+    [csrf_token] => 5c0a7124782dc2bcc711ab3c262d468407baf27b90ec0abaa134ac6dd8fd3771
+    [user_id] => 15
+    [username] => testuser
+    [user_role] => customer
+    [success] => Welcome back, Test User!
+)
+
+2026-02-20 16:48:19 - Index Session: Array
+(
+    [admin_id] => 1
+    [admin_username] => admin
+    [admin_role] => admin
+    [csrf_token] => 5c0a7124782dc2bcc711ab3c262d468407baf27b90ec0abaa134ac6dd8fd3771
+    [user_id] => 15
+    [username] => testuser
+    [user_role] => customer
+    [success] => Welcome back, Test User!
+)
+
+2026-02-20 16:48:19 - Index Session: Array
+(
+    [admin_id] => 1
+    [admin_username] => admin
+    [admin_role] => admin
+    [csrf_token] => 5c0a7124782dc2bcc711ab3c262d468407baf27b90ec0abaa134ac6dd8fd3771
+    [user_id] => 15
+    [username] => testuser
+    [user_role] => customer
+    [success] => Welcome back, Test User!
+)
+
+2026-02-20 16:48:20 - Index Session: Array
+(
+    [admin_id] => 1
+    [admin_username] => admin
+    [admin_role] => admin
+    [csrf_token] => 5c0a7124782dc2bcc711ab3c262d468407baf27b90ec0abaa134ac6dd8fd3771
+    [user_id] => 15
+    [username] => testuser
+    [user_role] => customer
+    [success] => Welcome back, Test User!
+)
+
+2026-02-20 16:48:20 - Index Session: Array
+(
+    [admin_id] => 1
+    [admin_username] => admin
+    [admin_role] => admin
+    [csrf_token] => 5c0a7124782dc2bcc711ab3c262d468407baf27b90ec0abaa134ac6dd8fd3771
+    [user_id] => 15
+    [username] => testuser
+    [user_role] => customer
+    [success] => Welcome back, Test User!
+)
+
+2026-02-20 16:48:20 - Index Session: Array
+(
+    [admin_id] => 1
+    [admin_username] => admin
+    [admin_role] => admin
+    [csrf_token] => 5c0a7124782dc2bcc711ab3c262d468407baf27b90ec0abaa134ac6dd8fd3771
+    [user_id] => 15
+    [username] => testuser
+    [user_role] => customer
+    [success] => Welcome back, Test User!
+)
+
+2026-02-20 16:48:20 - Index Session: Array
+(
+    [admin_id] => 1
+    [admin_username] => admin
+    [admin_role] => admin
+    [csrf_token] => 5c0a7124782dc2bcc711ab3c262d468407baf27b90ec0abaa134ac6dd8fd3771
+    [user_id] => 15
+    [username] => testuser
+    [user_role] => customer
+    [success] => Welcome back, Test User!
+)
+
+2026-02-20 16:48:20 - Index Session: Array
+(
+    [admin_id] => 1
+    [admin_username] => admin
+    [admin_role] => admin
+    [csrf_token] => 5c0a7124782dc2bcc711ab3c262d468407baf27b90ec0abaa134ac6dd8fd3771
+    [user_id] => 15
+    [username] => testuser
+    [user_role] => customer
+    [success] => Welcome back, Test User!
+)
+
+2026-02-20 16:48:21 - Index Session: Array
+(
+    [admin_id] => 1
+    [admin_username] => admin
+    [admin_role] => admin
+    [csrf_token] => 5c0a7124782dc2bcc711ab3c262d468407baf27b90ec0abaa134ac6dd8fd3771
+    [user_id] => 15
+    [username] => testuser
+    [user_role] => customer
+    [success] => Welcome back, Test User!
+)
+
+2026-02-20 16:48:21 - Index Session: Array
+(
+    [admin_id] => 1
+    [admin_username] => admin
+    [admin_role] => admin
+    [csrf_token] => 5c0a7124782dc2bcc711ab3c262d468407baf27b90ec0abaa134ac6dd8fd3771
+    [user_id] => 15
+    [username] => testuser
+    [user_role] => customer
+    [success] => Welcome back, Test User!
+)
+
+2026-02-20 16:48:21 - Index Session: Array
+(
+    [admin_id] => 1
+    [admin_username] => admin
+    [admin_role] => admin
+    [csrf_token] => 5c0a7124782dc2bcc711ab3c262d468407baf27b90ec0abaa134ac6dd8fd3771
+    [user_id] => 15
+    [username] => testuser
+    [user_role] => customer
+    [success] => Welcome back, Test User!
+)
+
+2026-02-20 16:48:21 - Index Session: Array
+(
+    [admin_id] => 1
+    [admin_username] => admin
+    [admin_role] => admin
+    [csrf_token] => 5c0a7124782dc2bcc711ab3c262d468407baf27b90ec0abaa134ac6dd8fd3771
+    [user_id] => 15
+    [username] => testuser
+    [user_role] => customer
+    [success] => Welcome back, Test User!
+)
+
+2026-02-20 16:50:57 - Index Session: Array
+(
+    [admin_id] => 1
+    [admin_username] => admin
+    [admin_role] => admin
+    [csrf_token] => 5c0a7124782dc2bcc711ab3c262d468407baf27b90ec0abaa134ac6dd8fd3771
+    [user_id] => 15
+    [username] => testuser
+    [user_role] => customer
+    [success] => Welcome back, Test User!
+)
+
+2026-02-20 16:51:48 - Index Session: Array
+(
+    [admin_id] => 1
+    [admin_username] => admin
+    [admin_role] => admin
+    [csrf_token] => 5c0a7124782dc2bcc711ab3c262d468407baf27b90ec0abaa134ac6dd8fd3771
+    [user_id] => 15
+    [username] => testuser
+    [user_role] => customer
+    [success] => Welcome back, Test User!
+)
+
+2026-02-20 16:53:18 - Index Session: Array
+(
+    [admin_id] => 1
+    [admin_username] => admin
+    [admin_role] => admin
+    [csrf_token] => 5c0a7124782dc2bcc711ab3c262d468407baf27b90ec0abaa134ac6dd8fd3771
+    [user_id] => 15
+    [username] => testuser
+    [user_role] => customer
+    [success] => Welcome back, Test User!
+)
+
+2026-02-20 16:53:18 - Index Session: Array
+(
+    [admin_id] => 1
+    [admin_username] => admin
+    [admin_role] => admin
+    [csrf_token] => 5c0a7124782dc2bcc711ab3c262d468407baf27b90ec0abaa134ac6dd8fd3771
+    [user_id] => 15
+    [username] => testuser
+    [user_role] => customer
+    [success] => Welcome back, Test User!
+)
+
+2026-02-20 16:53:19 - Index Session: Array
+(
+    [admin_id] => 1
+    [admin_username] => admin
+    [admin_role] => admin
+    [csrf_token] => 5c0a7124782dc2bcc711ab3c262d468407baf27b90ec0abaa134ac6dd8fd3771
+    [user_id] => 15
+    [username] => testuser
+    [user_role] => customer
+    [success] => Welcome back, Test User!
+)
+
+2026-02-20 16:53:19 - Index Session: Array
+(
+    [admin_id] => 1
+    [admin_username] => admin
+    [admin_role] => admin
+    [csrf_token] => 5c0a7124782dc2bcc711ab3c262d468407baf27b90ec0abaa134ac6dd8fd3771
+    [user_id] => 15
+    [username] => testuser
+    [user_role] => customer
+    [success] => Welcome back, Test User!
+)
+
+2026-02-20 16:53:19 - Index Session: Array
+(
+    [admin_id] => 1
+    [admin_username] => admin
+    [admin_role] => admin
+    [csrf_token] => 5c0a7124782dc2bcc711ab3c262d468407baf27b90ec0abaa134ac6dd8fd3771
+    [user_id] => 15
+    [username] => testuser
+    [user_role] => customer
+    [success] => Welcome back, Test User!
+)
+
+2026-02-20 16:53:19 - Index Session: Array
+(
+    [admin_id] => 1
+    [admin_username] => admin
+    [admin_role] => admin
+    [csrf_token] => 5c0a7124782dc2bcc711ab3c262d468407baf27b90ec0abaa134ac6dd8fd3771
+    [user_id] => 15
+    [username] => testuser
+    [user_role] => customer
+    [success] => Welcome back, Test User!
+)
+
+2026-02-20 16:53:20 - Index Session: Array
+(
+    [admin_id] => 1
+    [admin_username] => admin
+    [admin_role] => admin
+    [csrf_token] => 5c0a7124782dc2bcc711ab3c262d468407baf27b90ec0abaa134ac6dd8fd3771
+    [user_id] => 15
+    [username] => testuser
+    [user_role] => customer
+    [success] => Welcome back, Test User!
+)
+
+2026-02-20 16:53:20 - Index Session: Array
+(
+    [admin_id] => 1
+    [admin_username] => admin
+    [admin_role] => admin
+    [csrf_token] => 5c0a7124782dc2bcc711ab3c262d468407baf27b90ec0abaa134ac6dd8fd3771
+    [user_id] => 15
+    [username] => testuser
+    [user_role] => customer
+    [success] => Welcome back, Test User!
+)
+
+2026-02-20 16:53:20 - Index Session: Array
+(
+    [admin_id] => 1
+    [admin_username] => admin
+    [admin_role] => admin
+    [csrf_token] => 5c0a7124782dc2bcc711ab3c262d468407baf27b90ec0abaa134ac6dd8fd3771
+    [user_id] => 15
+    [username] => testuser
+    [user_role] => customer
+    [success] => Welcome back, Test User!
+)
+
+2026-02-20 16:53:20 - Index Session: Array
+(
+    [admin_id] => 1
+    [admin_username] => admin
+    [admin_role] => admin
+    [csrf_token] => 5c0a7124782dc2bcc711ab3c262d468407baf27b90ec0abaa134ac6dd8fd3771
+    [user_id] => 15
+    [username] => testuser
+    [user_role] => customer
+    [success] => Welcome back, Test User!
+)
+
+2026-02-20 16:53:20 - Index Session: Array
+(
+    [admin_id] => 1
+    [admin_username] => admin
+    [admin_role] => admin
+    [csrf_token] => 5c0a7124782dc2bcc711ab3c262d468407baf27b90ec0abaa134ac6dd8fd3771
+    [user_id] => 15
+    [username] => testuser
+    [user_role] => customer
+    [success] => Welcome back, Test User!
+)
+
+2026-02-20 16:53:21 - Index Session: Array
+(
+    [admin_id] => 1
+    [admin_username] => admin
+    [admin_role] => admin
+    [csrf_token] => 5c0a7124782dc2bcc711ab3c262d468407baf27b90ec0abaa134ac6dd8fd3771
+    [user_id] => 15
+    [username] => testuser
+    [user_role] => customer
+    [success] => Welcome back, Test User!
+)
+
+2026-02-20 16:53:22 - Index Session: Array
+(
+    [admin_id] => 1
+    [admin_username] => admin
+    [admin_role] => admin
+    [csrf_token] => 5c0a7124782dc2bcc711ab3c262d468407baf27b90ec0abaa134ac6dd8fd3771
+    [user_id] => 15
+    [username] => testuser
+    [user_role] => customer
+    [success] => Welcome back, Test User!
+)
+
+2026-02-20 16:53:22 - Index Session: Array
+(
+    [admin_id] => 1
+    [admin_username] => admin
+    [admin_role] => admin
+    [csrf_token] => 5c0a7124782dc2bcc711ab3c262d468407baf27b90ec0abaa134ac6dd8fd3771
+    [user_id] => 15
+    [username] => testuser
+    [user_role] => customer
+    [success] => Welcome back, Test User!
+)
+
+2026-02-20 16:53:23 - Index Session: Array
+(
+    [admin_id] => 1
+    [admin_username] => admin
+    [admin_role] => admin
+    [csrf_token] => 5c0a7124782dc2bcc711ab3c262d468407baf27b90ec0abaa134ac6dd8fd3771
+    [user_id] => 15
+    [username] => testuser
+    [user_role] => customer
+    [success] => Welcome back, Test User!
+)
+
+2026-02-20 16:53:23 - Index Session: Array
+(
+    [admin_id] => 1
+    [admin_username] => admin
+    [admin_role] => admin
+    [csrf_token] => 5c0a7124782dc2bcc711ab3c262d468407baf27b90ec0abaa134ac6dd8fd3771
+    [user_id] => 15
+    [username] => testuser
+    [user_role] => customer
+    [success] => Welcome back, Test User!
+)
+
+2026-02-20 16:53:23 - Index Session: Array
+(
+    [admin_id] => 1
+    [admin_username] => admin
+    [admin_role] => admin
+    [csrf_token] => 5c0a7124782dc2bcc711ab3c262d468407baf27b90ec0abaa134ac6dd8fd3771
+    [user_id] => 15
+    [username] => testuser
+    [user_role] => customer
+    [success] => Welcome back, Test User!
+)
+
+2026-02-20 16:53:23 - Index Session: Array
+(
+    [admin_id] => 1
+    [admin_username] => admin
+    [admin_role] => admin
+    [csrf_token] => 5c0a7124782dc2bcc711ab3c262d468407baf27b90ec0abaa134ac6dd8fd3771
+    [user_id] => 15
+    [username] => testuser
+    [user_role] => customer
+    [success] => Welcome back, Test User!
+)
+
+2026-02-20 16:54:00 - Index Session: Array
+(
+    [admin_id] => 1
+    [admin_username] => admin
+    [admin_role] => admin
+    [csrf_token] => 5c0a7124782dc2bcc711ab3c262d468407baf27b90ec0abaa134ac6dd8fd3771
+    [user_id] => 15
+    [username] => testuser
+    [user_role] => customer
+    [success] => Welcome back, Test User!
+)
+
+2026-02-20 16:55:15 - Index Session: Array
+(
+    [admin_id] => 1
+    [admin_username] => admin
+    [admin_role] => admin
+    [csrf_token] => 5c0a7124782dc2bcc711ab3c262d468407baf27b90ec0abaa134ac6dd8fd3771
+    [user_id] => 15
+    [username] => testuser
+    [user_role] => customer
+    [success] => Welcome back, Test User!
+)
+
+2026-02-20 16:58:38 - Index Session: Array
+(
+    [admin_id] => 1
+    [admin_username] => admin
+    [admin_role] => admin
+    [csrf_token] => 5c0a7124782dc2bcc711ab3c262d468407baf27b90ec0abaa134ac6dd8fd3771
+    [user_id] => 15
+    [username] => testuser
+    [user_role] => customer
+    [success] => Welcome back, Test User!
+)
+
+2026-02-20 17:02:12 - Index Session: Array
+(
+    [admin_id] => 1
+    [admin_username] => admin
+    [admin_role] => admin
+    [csrf_token] => 5c0a7124782dc2bcc711ab3c262d468407baf27b90ec0abaa134ac6dd8fd3771
+    [user_id] => 15
+    [username] => testuser
+    [user_role] => customer
+    [success] => Welcome back, Test User!
+)
+
+2026-02-20 17:02:13 - Index Session: Array
+(
+    [admin_id] => 1
+    [admin_username] => admin
+    [admin_role] => admin
+    [csrf_token] => 5c0a7124782dc2bcc711ab3c262d468407baf27b90ec0abaa134ac6dd8fd3771
+    [user_id] => 15
+    [username] => testuser
+    [user_role] => customer
+    [success] => Welcome back, Test User!
+)
+
+2026-02-20 17:02:13 - Index Session: Array
+(
+    [admin_id] => 1
+    [admin_username] => admin
+    [admin_role] => admin
+    [csrf_token] => 5c0a7124782dc2bcc711ab3c262d468407baf27b90ec0abaa134ac6dd8fd3771
+    [user_id] => 15
+    [username] => testuser
+    [user_role] => customer
+    [success] => Welcome back, Test User!
+)
+
+2026-02-20 17:02:13 - Index Session: Array
+(
+    [admin_id] => 1
+    [admin_username] => admin
+    [admin_role] => admin
+    [csrf_token] => 5c0a7124782dc2bcc711ab3c262d468407baf27b90ec0abaa134ac6dd8fd3771
+    [user_id] => 15
+    [username] => testuser
+    [user_role] => customer
+    [success] => Welcome back, Test User!
+)
+
+2026-02-20 17:02:13 - Index Session: Array
+(
+    [admin_id] => 1
+    [admin_username] => admin
+    [admin_role] => admin
+    [csrf_token] => 5c0a7124782dc2bcc711ab3c262d468407baf27b90ec0abaa134ac6dd8fd3771
+    [user_id] => 15
+    [username] => testuser
+    [user_role] => customer
+    [success] => Welcome back, Test User!
+)
+
+2026-02-20 17:02:14 - Index Session: Array
+(
+    [admin_id] => 1
+    [admin_username] => admin
+    [admin_role] => admin
+    [csrf_token] => 5c0a7124782dc2bcc711ab3c262d468407baf27b90ec0abaa134ac6dd8fd3771
+    [user_id] => 15
+    [username] => testuser
+    [user_role] => customer
+    [success] => Welcome back, Test User!
+)
+
+2026-02-20 17:02:14 - Index Session: Array
+(
+    [admin_id] => 1
+    [admin_username] => admin
+    [admin_role] => admin
+    [csrf_token] => 5c0a7124782dc2bcc711ab3c262d468407baf27b90ec0abaa134ac6dd8fd3771
+    [user_id] => 15
+    [username] => testuser
+    [user_role] => customer
+    [success] => Welcome back, Test User!
+)
+
+2026-02-20 17:02:14 - Index Session: Array
+(
+    [admin_id] => 1
+    [admin_username] => admin
+    [admin_role] => admin
+    [csrf_token] => 5c0a7124782dc2bcc711ab3c262d468407baf27b90ec0abaa134ac6dd8fd3771
+    [user_id] => 15
+    [username] => testuser
+    [user_role] => customer
+    [success] => Welcome back, Test User!
+)
+
+2026-02-20 17:02:14 - Index Session: Array
+(
+    [admin_id] => 1
+    [admin_username] => admin
+    [admin_role] => admin
+    [csrf_token] => 5c0a7124782dc2bcc711ab3c262d468407baf27b90ec0abaa134ac6dd8fd3771
+    [user_id] => 15
+    [username] => testuser
+    [user_role] => customer
+    [success] => Welcome back, Test User!
+)
+
+2026-02-20 17:02:14 - Index Session: Array
+(
+    [admin_id] => 1
+    [admin_username] => admin
+    [admin_role] => admin
+    [csrf_token] => 5c0a7124782dc2bcc711ab3c262d468407baf27b90ec0abaa134ac6dd8fd3771
+    [user_id] => 15
+    [username] => testuser
+    [user_role] => customer
+    [success] => Welcome back, Test User!
+)
+
+2026-02-20 17:02:15 - Index Session: Array
+(
+    [admin_id] => 1
+    [admin_username] => admin
+    [admin_role] => admin
+    [csrf_token] => 5c0a7124782dc2bcc711ab3c262d468407baf27b90ec0abaa134ac6dd8fd3771
+    [user_id] => 15
+    [username] => testuser
+    [user_role] => customer
+    [success] => Welcome back, Test User!
+)
+
+2026-02-20 17:02:15 - Index Session: Array
+(
+    [admin_id] => 1
+    [admin_username] => admin
+    [admin_role] => admin
+    [csrf_token] => 5c0a7124782dc2bcc711ab3c262d468407baf27b90ec0abaa134ac6dd8fd3771
+    [user_id] => 15
+    [username] => testuser
+    [user_role] => customer
+    [success] => Welcome back, Test User!
+)
+
+2026-02-20 17:02:15 - Index Session: Array
+(
+    [admin_id] => 1
+    [admin_username] => admin
+    [admin_role] => admin
+    [csrf_token] => 5c0a7124782dc2bcc711ab3c262d468407baf27b90ec0abaa134ac6dd8fd3771
+    [user_id] => 15
+    [username] => testuser
+    [user_role] => customer
+    [success] => Welcome back, Test User!
+)
+
+2026-02-20 17:02:36 - Index Session: Array
+(
+    [admin_id] => 1
+    [admin_username] => admin
+    [admin_role] => admin
+    [csrf_token] => 5c0a7124782dc2bcc711ab3c262d468407baf27b90ec0abaa134ac6dd8fd3771
+    [user_id] => 15
+    [username] => testuser
+    [user_role] => customer
+    [success] => Welcome back, Test User!
+)
+
+2026-02-20 17:02:42 - Index Session: Array
+(
+    [admin_id] => 1
+    [admin_username] => admin
+    [admin_role] => admin
+    [csrf_token] => 5c0a7124782dc2bcc711ab3c262d468407baf27b90ec0abaa134ac6dd8fd3771
+)
+
+2026-02-20 17:02:46 - Index Session: Array
+(
+    [admin_id] => 1
+    [admin_username] => admin
+    [admin_role] => admin
+    [csrf_token] => 5c0a7124782dc2bcc711ab3c262d468407baf27b90ec0abaa134ac6dd8fd3771
+)
+
+2026-02-20 17:11:14 - Index Session: Array
+(
+    [admin_id] => 1
+    [admin_username] => admin
+    [admin_role] => super_admin
+    [csrf_token] => 5c0a7124782dc2bcc711ab3c262d468407baf27b90ec0abaa134ac6dd8fd3771
+    [admin_logged_in] => 1
+    [admin_name] => Super Admin
+    [user_id] => 15
+    [username] => testuser
+    [user_role] => customer
+    [success] => Welcome back, Test User!
+)
+
+2026-02-20 17:15:49 - Index Session: Array
+(
+    [admin_id] => 1
+    [admin_username] => admin
+    [admin_role] => super_admin
+    [csrf_token] => 5c0a7124782dc2bcc711ab3c262d468407baf27b90ec0abaa134ac6dd8fd3771
+    [admin_logged_in] => 1
+    [admin_name] => Super Admin
+    [user_id] => 15
+    [username] => testuser
+    [user_role] => customer
+    [success] => Welcome back, Test User!
+)
+
